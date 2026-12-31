@@ -2058,8 +2058,9 @@
         <div class="team"><input aria-label="Lag 2 navn" value="Team Glitter"><span class="score" id="score1">0</span>
         </div>
       </div>
-      <div class="actions"><button class="btn" id="addTeam">＋ Legg til lag</button><button class="btn" id="soundToggle"
-          aria-pressed="true">🔊 Lyd på</button><button class="btn" id="reset">↻ Nullstill spill</button></div>
+      <div class="actions"><button class="btn" id="addTeam">＋ Legg til lag</button><button class="btn" id="bonus100">✨
+          +100 BONUS</button><button class="btn" id="soundToggle" aria-pressed="true">🔊 Lyd på</button><button
+          class="btn" id="reset">↻ Nullstill spill</button></div>
     </section>
 
     <section class="board-shell">
@@ -2113,9 +2114,9 @@
       <div class="elf-content">
         <div class="elf-photo-wrap"><img class="elf-photo" id="elfPhoto" src="assets/elf/user-elf-toast.webp"
             alt="Rampenissen har funnet på noe rampete"></div>
-        <div class="elf-photo-credit" id="elfPhotoCredit">Et ekte rampenissebilde fra dere 💗</div>
+        <div class="elf-photo-credit" id="elfPhotoCredit">Rampenissen 💗</div>
         <div class="elf-kicker">🚨 RAMPE-NISSE-ALARM · 5-MINUTTERS KAOS 🚨</div>
-        <h2 id="elfHeading">HO HO HOLD UP!</h2>
+        <h2 id="elfHeading">HO HO (nej, julen er ikke over)!</h2>
         <div class="elf-target" id="elfTarget">TEAM DISCO</div>
         <div class="elf-challenge" id="elfChallenge">En rampete utfordring dukker opp her.</div>
         <p class="elf-note" id="elfNote">Valgfri slurk kan alltid byttes med alkoholfri drikke eller utfordringen –
@@ -2156,43 +2157,44 @@
     const categories = [
       {
         name: "🇳🇴 Norge", questions: [
-          ["Johannes Høsflot Klæbo won every cross-country event he entered at the 2026 Winter Olympics. How many gold medals did he win?", "Six gold medals — the first athlete ever to win six golds at a single Winter Olympics."],
-          ["How many total medals did Norway win at the Milano Cortina 2026 Winter Olympics?", "41 medals, including 18 gold."],
-          ["Which Norwegian football club stunned Europe by beating Inter in the Champions League in February 2026?", "Bodø/Glimt."],
+          ["What was the final score of the Norway-England quater finals?", "1-2."],
+          ["Johannes Høsflot Klæbo won every cross-country event he entered at the 2026 Winter Olympics. How many gold medals did he win?", "Six gold medals."],
           ["Which Norwegian film won the Academy Award for Best International Feature Film in March 2026?", "Sentimental Value (Affeksjonsverdi)."],
-          ["Which Norwegian footballer scored both goals when Norway beat Brazil 2–1 at the 2026 World Cup on July 5?", "Erling Braut Haaland."]]
+          ["What is the norwegian version of Krillion, made by Jørgen Fjeldberg (Jølle)", "Topptur"],
+          ["Which politcian did Erlend Mørch go to the US to podcast about the world cup with?", "Mímir Kristjánsson."]]
       },
       {
         name: "😋 God og blandet", questions: [
-          ["Which country did Denmark beat 34–27 in the final to win the 2026 Men's European Handball Championship on February 1?", "Germany."],
-          ["Which Danish club won the Danish Superliga in May 2026, its first title since 1986?", "AGF (Aarhus Gymnastikforening)."],
-          ["Which Danish badminton star announced his retirement on April 15, 2026?", "Viktor Axelsen."],
-          ["Which prime minister began a third term after Denmark's 2026 election?", "Mette Frederiksen."],
-          ["Which self-governing territory was at the centre of Denmark's diplomatic dispute with the United States in early 2026?", "Greenland."]]
+          ["Which artist was named Spotify's Global Top Artist for the fifth time in 2026?", "Bad Bunny."],
+          ["What is the documentary about Elizabeth Holmes called?", "You Can See Everything"],
+          ["What did Erling Haaland bring home from the 2026 World Cup that was arguably stranger than a trophy?", "A taxidermied raccoon."],
+          ["Which type of company did featured Sydney Sweeney in its controversial campaign?", " Sports betting (Novig)."]
+          ["", ""]
+        ]
       },
       {
         name: "📱 Popkultur", questions: [
-          ["What was the nostalgic TikTok trend that made everyone want to go back to 2016?", "“2026 is the new 2016.”"],
-          ["Which huge video game became one of 2026's major cultural moments and influenced music listening?", "Grand Theft Auto VI (GTA VI)."],
-          ["Which artist teamed up with Burna Boy on “Dai Dai”, a major 2026 football anthem?", "Shakira."],
-          ["Which artist was named Spotify's Global Top Artist for the fifth time in 2026?", "Bad Bunny."],
-          ["Which kind of music saw a major global boost in 2026, with house among the growing genres?", "Underground and niche music scenes, including house music. Accept: house."]]
+          ["2026 is the new ...? (what year)", "2026 is the new 2016."],
+          ["What is the name of the viral show about two hockeyplayers that fall in love?", "Heated Rivalry."],
+          ["Which artists played at the World Cup Final? name at least 3", "Madonna, Shakira, BTS and Justin Bieber."],
+          ["Name at least two celebraty couples that got married in 2026?", "Taylor Swift & Travic Kelce, Dua Lipa & Callum Turner, Zendaya & Tom Holland"],
+          ["What is the name of the podcast/youtube channel that was cancelled, because of the host cheated on his wife and co-host, with another employee", "H3H3"]]
       },
       {
         name: "🕵️ Hvem er dette?", questions: [
-          ["I won six cross-country skiing gold medals at Milano Cortina and became the most decorated Winter Olympian by gold medals. Who am I?", "Johannes Høsflot Klæbo."],
-          ["I'm Danish, was named MVP and top scorer at the 2026 Men's European Handball Championship with 68 goals. Who am I?", "Mathias Gidsel."],
-          ["I'm Norwegian and scored twice against Brazil at the 2026 FIFA World Cup. Who am I?", "Erling Braut Haaland."],
-          ["I'm the Danish prime minister who continued into a third term after the March 2026 election. Who am I?", "Mette Frederiksen."],
-          ["I'm the artist who teamed up with Burna Boy on “Dai Dai”, one of 2026's big football songs. Who am I?", "Shakira."]]
+          ["", ""],
+          ["", ""],
+          ["", ""],
+          ["", ""],
+          ["", ""]]
       },
       {
         name: "🪩 Grip diskokulen!", questions: [
-          ["DO YOU KNOW THE LYRICS: Finish the lyrics on this song + 100 for artist and song name"],
-          ["DO YOU KNOW THE LYRICS: Finish the lyrics on this song + 100 for artist and song name"],
-          ["DO YOU KNOW THE LYRICS: Finish the lyrics on this song + 100 for artist and song name"],
-          ["DO YOU KNOW THE LYRICS: Finish the lyrics on this song + 100 for artist and song name"],
-          ["DO YOU KNOW THE LYRICS: Finish the lyrics on this song + 100 for artist and song name"]
+          ["Grip diskokulen: Norways most played song (incl. artist) 2026 + 100 points if you sing"],
+          ["Grip diskokulen: Finish the lyrics + 300 points if you know the dance"],
+          ["Grip diskokulen: Global most played song 2026 (incl. artist) + 100 points if you sing"],
+          ["Grip diskokulen: Finish the lyrics + 100 points for name of song and artist"],
+          ["Grip diskokulen: Finish the saying + 100 points for what sport and name of person"]
         ]
       }
     ];
@@ -2231,33 +2233,33 @@
     const fxLooks = [
       { cls: 'norway', emoji: '🌌', title: 'NORGE!', sub: 'Hvor mye kan du om fedrelandet?' },
       { cls: 'denmark', emoji: '🧚', title: 'Hmmm..?', sub: 'Hvor mye kan du... om alt?' },
-      { cls: 'pop', emoji: '📸', title: 'POP CULTURE MOMENT!', sub: 'Paparazzi! Serve the drama' },
+      { cls: 'pop', emoji: '📸', title: 'POP CULTURE MOMENT!', sub: 'Dramaaaaa' },
       { cls: 'who', emoji: '🕵️', title: 'MYSTERIET KALLER!', sub: 'Detective mode: activated' },
-      { cls: 'disco-fx', emoji: '🪩', title: 'GRIP DISCOKULEN!', sub: 'Disco inferno · alle på dansegulvet' }
+      { cls: 'disco-fx', emoji: '🪩', title: 'GRIP DISCOKULEN!', sub: 'Disco demolition elns.' }
     ];
     function categoryFX(ci, done) {
-      const f = fxLooks[ci]; beep(ci === 4 ? 880 : 560, .12, 'triangle'); fxStage.className = 'fx-stage active ' + f.cls;
+      const f = fxLooks[ci]; sfx(ci === 4 ? 'disco' : 'category'); fxStage.className = 'fx-stage active ' + f.cls;
       document.getElementById('fxTitle').textContent = f.title; document.getElementById('fxSub').textContent = f.sub; document.getElementById('fxEmoji').textContent = f.emoji;
       if (ci === 4) { confetti(); setTimeout(() => confetti(), 350); }
       setTimeout(() => { fxStage.className = 'fx-stage'; done(); }, ci === 4 ? 1750 : 1150);
     }
     function sparkBurst(el) { const r = el.getBoundingClientRect(); for (let i = 0; i < 12; i++) { const x = document.createElement('span'); x.className = 'fx-spark'; x.textContent = ['✦', '✧', '★', '♡'][i % 4]; x.style.left = (r.left + r.width / 2) + 'px'; x.style.top = (r.top + r.height / 2) + 'px'; x.style.setProperty('--dx', (Math.cos(i * Math.PI / 6) * 95) + 'px'); x.style.setProperty('--dy', (Math.sin(i * Math.PI / 6) * 95) + 'px'); document.body.appendChild(x); setTimeout(() => x.remove(), 1000); } }
     const elfPranks = [
-      { text: '{team}: Recreate Klæbo’s sixth Olympic gold celebration in slow motion. Everyone else is the commentary panel.', note: '2026 mode: six golds, zero modesty.' },
-      { text: '{team}: Give a 10-second press conference after Denmark wins the European Handball Championship. Journalists: ask ridiculous questions!', note: 'Answer as if you just beat Germany 34–27.' },
-      { text: '{team}: Commentate dramatically on someone taking a sip of water as if Haaland has just scored against Brazil.', note: 'Full World Cup commentator energy required.' },
-      { text: '{team}: Invent a 2026 TikTok trend on the spot. Theme: “2026 is the new 2016”.', note: 'You have 15 seconds. No planning.' },
-      { text: '{team}: Give a victory speech as if AGF has just won the league after 40 years. At least one fake tear is required.', note: 'Aarhus celebration, but make it theatrical.' },
-      { text: '{team}: Act out Bulgaria winning Eurovision without saying a single word. Everyone else has to guess.', note: 'Bigger arm movements = better.' },
-      { text: '{team}: Make a GTA VI trailer entrance into the room. Three sound effects are mandatory.', note: 'Main character energy or nothing.' },
-      { text: '{team}: Imitate a sports reporter trying to explain Norway’s 41 Olympic medals in under 10 seconds.', note: 'Talk faster. Gesture more.' },
-      { text: '{team}: Recap 2026 using only three words and two sound effects. Everyone else has to guess the moment.', note: 'Chaos is a valid storytelling technique.' }
+      { text: '{team}: Alle med kjæreste drikker' },
+      { text: '{team}: Alle single drikker' },
+      { text: '{team}: Hele laget må drikke!' },
+      { text: '{team}: Bonusoppgave!' },
+      { text: '{team}: 2 minute new years speech for + 200 points' },
+      { text: '{team}: Bonusoppgave!' },
+      { text: '{team}: For 200 points, who can recreate the best creepy dancing guy meme' },
+      { text: '{team}: Bonusoppgave!' },
+      { text: '{team}: Describe a happening from 2026 without words (sound effects okay). + 200 points if your teammates guess right' }
     ];
     let elfPrankBag = [];
     function nextElfPrank() { if (!elfPrankBag.length) { elfPrankBag = elfPranks.map((_, i) => i); for (let i = elfPrankBag.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1));[elfPrankBag[i], elfPrankBag[j]] = [elfPrankBag[j], elfPrankBag[i]]; } } return elfPranks[elfPrankBag.pop()]; }
     let lastElfPhoto = -1;
     function showElfPrank() {
-      if (!teams.length) return; beep(260, .3, 'sawtooth'); const team = teams[Math.floor(Math.random() * teams.length)]; const prank = nextElfPrank(); document.getElementById('elfTarget').textContent = team.name + ' 👀'; document.getElementById('elfChallenge').textContent = prank.text.replaceAll('{team}', team.name); document.getElementById('elfNote').textContent = prank.note + ' 💗'; const elfPhotos = [
+      if (!teams.length) return; sfx('mischief'); const team = teams[Math.floor(Math.random() * teams.length)]; const prank = nextElfPrank(); document.getElementById('elfTarget').textContent = team.name + ' 👀'; document.getElementById('elfChallenge').textContent = prank.text.replaceAll('{team}', team.name); document.getElementById('elfNote').textContent = prank.note + ' 💗'; const elfPhotos = [
         { src: 'assets/elf/user-elf-toast.webp', credit: 'Rampenissen bæsjer i vasken' },
         { src: 'assets/elf/user-elf-toilet.webp', credit: 'Rampenissen og toalettpapirkaos' },
         { src: 'assets/elf/user-elf-snowman.webp', credit: 'Rampenissen med snømann' },
@@ -2287,7 +2289,7 @@
       document.getElementById('answer').classList.remove('show'); document.getElementById('reveal').textContent = 'Reveal answer ✨';
       const previousWinner = awarded.get(key);
       document.getElementById('awardHint').textContent = previousWinner !== undefined ? `Nåværende vinner: ${teams[previousWinner]?.name || 'ukjent lag'}. Velg et lag under for å endre.` : 'Gi poeng til laget som svarte riktig.';
-      modal.classList.add('open'); renderTeams(); beep(700, .13, 'sine');
+      modal.classList.add('open'); renderTeams(); sfx('question');
     }
     function closeQuestion() { modal.classList.remove('open'); }
     function award(i) {
@@ -2303,6 +2305,28 @@
     modal.addEventListener('click', e => { if (e.target === modal) closeQuestion(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeQuestion(); });
     document.getElementById('addTeam').onclick = () => { if (teams.length >= 4) { toast('Maks fire lag – la konkurransen begynne!'); return; } teams.push({ name: `Team ${teams.length + 1}`, score: 0 }); renderTeams(); };
+    document.getElementById('bonus100').onclick = () => {
+      const choice = prompt(
+        `Who gets 100 bonus points?\n\n` +
+        teams.map((t, i) => `${i + 1}. ${t.name}`).join('\n') +
+        '\n\nEnter the team number:'
+      );
+
+      if (choice === null) return;
+
+      const index = Number(choice.trim()) - 1;
+
+      if (!Number.isInteger(index) || index < 0 || index >= teams.length) {
+        toast('Invalid team number!');
+        return;
+      }
+
+      teams[index].score += 100;
+      renderTeams();
+      confetti();
+      fanfare();
+      toast(`🎉 ${teams[index].name} got 100 BONUS POINTS!`);
+    };
     document.getElementById('reset').onclick = () => {
       if (!confirm('Nullstille spillet? Alle poeng og markerte spørsmål fjernes. Lagene beholdes – du kan slette enkeltlag med ×.')) return;
       used.clear(); awarded.clear(); teams.forEach(t => t.score = 0); render(); toast('Spillet er nullstilt! Lagene er beholdt 🥂');
@@ -2310,10 +2334,54 @@
     let toastTimer; function toast(msg) { const el = document.getElementById('toast'); el.textContent = msg; el.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove('show'), 2300); }
     function confetti() { for (let i = 0; i < 55; i++) { const p = document.createElement('i'); p.className = 'confetti'; p.style.left = Math.random() * 100 + 'vw'; p.style.background = ['#ff5da2', '#ffd36e', '#a87bd4', '#fff', '#ff9bc5'][i % 5]; p.style.animationDelay = Math.random() * .5 + 's'; p.style.transform = `rotate(${Math.random() * 360}deg)`; document.body.appendChild(p); setTimeout(() => p.remove(), 3500); } }
 
-    // VERSION 5: sound effects (only after user interaction), Twister, challenge roulette and finale.
+    // SYNTH PARTY SOUNDS · generated in the browser, no audio files needed.
     let soundOn = true, audioCtx = null;
-    function beep(freq = 660, duration = .11, type = 'sine', volume = .045) { if (!soundOn) return; try { audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)(); if (audioCtx.state === 'suspended') audioCtx.resume(); const o = audioCtx.createOscillator(), g = audioCtx.createGain(); o.type = type; o.frequency.setValueAtTime(freq, audioCtx.currentTime); g.gain.setValueAtTime(volume, audioCtx.currentTime); g.gain.exponentialRampToValueAtTime(.001, audioCtx.currentTime + duration); o.connect(g); g.connect(audioCtx.destination); o.start(); o.stop(audioCtx.currentTime + duration); } catch (e) { } }
-    function fanfare() { [523, 659, 784, 1047].forEach((f, i) => setTimeout(() => beep(f, .2, 'triangle', .06), i * 105)); }
+    function getAudio() {
+      if (!soundOn) return null;
+      try {
+        audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        return audioCtx;
+      } catch (e) { return null; }
+    }
+    function note(freq, start = 0, duration = .18, wave = 'sine', volume = .045, slide = 1) {
+      const ctx = getAudio(); if (!ctx) return;
+      const t = ctx.currentTime + start, osc = ctx.createOscillator(), gain = ctx.createGain();
+      const shimmer = ctx.createOscillator(), shimmerGain = ctx.createGain();
+      osc.type = wave; osc.frequency.setValueAtTime(freq, t);
+      if (slide !== 1) osc.frequency.exponentialRampToValueAtTime(Math.max(35, freq * slide), t + duration);
+      gain.gain.setValueAtTime(.0001, t);
+      gain.gain.exponentialRampToValueAtTime(volume, t + Math.min(.025, duration * .2));
+      gain.gain.exponentialRampToValueAtTime(.0001, t + duration);
+      shimmer.type = 'sine'; shimmer.frequency.setValueAtTime(freq * 2.01, t);
+      shimmerGain.gain.setValueAtTime(volume * .16, t);
+      shimmerGain.gain.exponentialRampToValueAtTime(.0001, t + duration * .75);
+      osc.connect(gain); gain.connect(ctx.destination);
+      shimmer.connect(shimmerGain); shimmerGain.connect(ctx.destination);
+      osc.start(t); shimmer.start(t); osc.stop(t + duration + .02); shimmer.stop(t + duration + .02);
+    }
+    function beep(freq = 660, duration = .11, type = 'sine', volume = .045) {
+      note(freq, 0, duration, type, volume, .985);
+    }
+    function sfx(kind = 'click') {
+      const patterns = {
+        question: [[659, 0, .11, 'sine', .035], [880, .075, .16, 'triangle', .045]],
+        category: [[392, 0, .13, 'triangle', .04], [523, .07, .13, 'triangle', .045], [784, .14, .2, 'sine', .05]],
+        disco: [[523, 0, .12, 'square', .025], [659, .09, .12, 'triangle', .04], [784, .18, .14, 'triangle', .045], [1047, .27, .32, 'sine', .055]],
+        mischief: [[330, 0, .13, 'sawtooth', .025, .72], [247, .12, .15, 'triangle', .035, 1.5], [392, .25, .22, 'square', .022, .8]],
+        spin: [[180, 0, .55, 'sawtooth', .018, 4.5], [360, .12, .4, 'triangle', .018, 2.5]],
+        click: [[740, 0, .075, 'sine', .025]],
+        reset: [[440, 0, .13, 'triangle', .035, .8], [330, .12, .2, 'sine', .03, .7]]
+      };
+      (patterns[kind] || patterns.click).forEach(([f, at, dur, wave, vol, slide]) => note(f, at, dur, wave, vol, slide ?? 1));
+    }
+    function fanfare() {
+      // Bright major-key arcade victory sting with a little sparkle on top.
+      [[523, 0], [659, .09], [784, .18], [1047, .29], [1319, .43]].forEach(([f, at], i) => {
+        note(f, at, i === 4 ? .48 : .22, 'triangle', i === 4 ? .055 : .04);
+      });
+      note(1568, .48, .32, 'sine', .018);
+    }
     document.getElementById('soundToggle').onclick = () => { soundOn = !soundOn; document.getElementById('soundToggle').textContent = soundOn ? '🔊 Lyd på' : '🔇 Lyd av'; document.getElementById('soundToggle').setAttribute('aria-pressed', String(soundOn)); if (soundOn) fanfare(); };
     const limbs = ['RIGHT HAND', 'LEFT HAND', 'RIGHT FOOT', 'LEFT FOOT', 'FOREHEAD (yes, seriously)', 'ELBOW'];
     const colors = [['PINK', '#ff4f9a'], ['RED', '#ff4545'], ['YELLOW', '#ffd84a'], ['BLUE', '#559bff'], ['GREEN', '#54c98b'], ['PURPLE', '#9c6bdf']];
@@ -2393,7 +2461,7 @@
     ];
     let wheelRotation = 0, wheelBusy = false;
     document.getElementById('wheelBtn').onclick = () => { document.getElementById('wheelOverlay').classList.add('open'); };
-    document.getElementById('spinWheel').onclick = () => { if (wheelBusy) return; wheelBusy = true; const idx = Math.floor(Math.random() * wheelOutcomes.length), slice = 360 / wheelOutcomes.length; const target = (360 - (idx * slice + slice / 2) + 360) % 360; const delta = (target - (wheelRotation % 360) + 360) % 360; wheelRotation += 1440 + delta; const disc = document.getElementById('wheelDisc'); disc.style.transform = `rotate(${wheelRotation}deg)`; document.getElementById('wheelResult').textContent = 'SPINNING…'; beep(420, .15, 'triangle'); setTimeout(() => { const o = wheelOutcomes[idx]; document.getElementById('wheelResult').textContent = `${o.icon} ${o.label}: ${o.text}`; fanfare(); confetti(); wheelBusy = false; }, 4100); };
+    document.getElementById('spinWheel').onclick = () => { if (wheelBusy) return; sfx('spin'); wheelBusy = true; const idx = Math.floor(Math.random() * wheelOutcomes.length), slice = 360 / wheelOutcomes.length; const target = (360 - (idx * slice + slice / 2) + 360) % 360; const delta = (target - (wheelRotation % 360) + 360) % 360; wheelRotation += 1440 + delta; const disc = document.getElementById('wheelDisc'); disc.style.transform = `rotate(${wheelRotation}deg)`; document.getElementById('wheelResult').textContent = 'SPINNING…'; beep(420, .15, 'triangle'); setTimeout(() => { const o = wheelOutcomes[idx]; document.getElementById('wheelResult').textContent = `${o.icon} ${o.label}: ${o.text}`; fanfare(); confetti(); wheelBusy = false; }, 4100); };
 
     // BLIND RANK — reveal five items one at a time and lock each rank.
     const blindSets = [
@@ -2405,13 +2473,13 @@
     ];
     let blindSet = null, blindOrder = [], blindIndex = 0, blindRanks = {};
     function startBlindSet() { blindSet = blindSets[Math.floor(Math.random() * blindSets.length)]; blindOrder = [...blindSet.items].sort(() => Math.random() - .5); blindIndex = 0; blindRanks = {}; renderBlind(); }
-    function renderBlind() { const itemEl = document.getElementById('blindItem'), progress = document.getElementById('blindProgress'), buttons = document.getElementById('rankButtons'), result = document.getElementById('blindResult'); if (blindIndex >= 5) { itemEl.textContent = 'ALL FIVE REVEALED!'; progress.textContent = blindSet.title + ' · COMPLETE'; buttons.innerHTML = ''; const lines = Object.entries(blindRanks).sort((a, b) => a[1] - b[1]).map(([item, rank]) => `${rank}. ${item}`); result.textContent = lines.join('  ·  '); return; } progress.textContent = `${blindSet.title} · ITEM ${blindIndex + 1} OF 5`; itemEl.textContent = blindOrder[blindIndex]; result.textContent = 'Choose an unused rank. No peeking at the next one!'; buttons.innerHTML = '';[1, 2, 3, 4, 5].forEach(rank => { const b = document.createElement('button'); b.textContent = rank; b.disabled = Object.values(blindRanks).includes(rank); b.onclick = () => { blindRanks[blindOrder[blindIndex]] = rank; blindIndex++; renderBlind(); beep(650, .08); }; buttons.appendChild(b); }); }
+    function renderBlind() { const itemEl = document.getElementById('blindItem'), progress = document.getElementById('blindProgress'), buttons = document.getElementById('rankButtons'), result = document.getElementById('blindResult'); if (blindIndex >= 5) { itemEl.textContent = 'ALL FIVE REVEALED!'; progress.textContent = blindSet.title + ' · COMPLETE'; buttons.innerHTML = ''; const lines = Object.entries(blindRanks).sort((a, b) => a[1] - b[1]).map(([item, rank]) => `${rank}. ${item}`); result.textContent = lines.join('  ·  '); return; } progress.textContent = `${blindSet.title} · ITEM ${blindIndex + 1} OF 5`; itemEl.textContent = blindOrder[blindIndex]; result.textContent = 'Choose an unused rank. No peeking at the next one!'; buttons.innerHTML = '';[1, 2, 3, 4, 5].forEach(rank => { const b = document.createElement('button'); b.textContent = rank; b.disabled = Object.values(blindRanks).includes(rank); b.onclick = () => { blindRanks[blindOrder[blindIndex]] = rank; blindIndex++; renderBlind(); sfx('click'); }; buttons.appendChild(b); }); }
     document.getElementById('blindBtn').onclick = () => { startBlindSet(); document.getElementById('blindOverlay').classList.add('open'); }; document.getElementById('blindNextSet').onclick = startBlindSet;
     document.querySelectorAll('[data-close]').forEach(b => b.onclick = () => document.getElementById(b.dataset.close).classList.remove('open'));
 
     // Tiny interaction sounds across the game.
-    document.getElementById('addTeam').addEventListener('click', () => beep(740));
-    document.getElementById('reset').addEventListener('click', () => beep(330));
+    document.getElementById('addTeam').addEventListener('click', () => sfx('click'));
+    document.getElementById('reset').addEventListener('click', () => sfx('reset'));
 
     render();
   </script>
