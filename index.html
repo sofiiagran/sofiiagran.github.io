@@ -101,6 +101,9 @@ button{font:700 12px 'DM Sans';cursor:pointer;border:0}
 .music-link{display:inline-block;margin-top:8px;color:#ffd4e8;text-decoration:underline;font-size:12px}
 @media(max-width:700px){.chaos-buttons{grid-template-columns:1fr 1fr}.chaos-btn{min-height:105px}}
 
+
+.party-overlay{position:fixed;inset:0;z-index:45;display:none;align-items:center;justify-content:center;padding:18px;background:#24102dcc;backdrop-filter:blur(12px)}.party-overlay.open{display:flex;animation:fade .2s}.party-panel{position:relative;width:min(560px,100%);padding:28px 24px 24px;text-align:center;border:2px solid #fff;border-radius:28px;background:linear-gradient(145deg,#fffafd,#ffdeec);box-shadow:0 25px 100px #09020b88;overflow:hidden}.party-panel h2{font-size:clamp(27px,6vw,40px);letter-spacing:-.06em;margin:8px 0 14px}.party-close{right:12px;top:12px}.wheel-pointer{font-size:27px;color:#d72e82;position:relative;z-index:2;margin-bottom:-10px;text-shadow:0 2px #fff}.wheel-disc{width:min(72vw,330px);height:min(72vw,330px);max-width:330px;max-height:330px;margin:0 auto 18px;border-radius:50%;border:9px solid white;box-shadow:0 12px 30px #8f326033;position:relative;background:conic-gradient(#ff5da2 0 45deg,#ffd36e 45deg 90deg,#8f65bd 90deg 135deg,#70cbb2 135deg 180deg,#ff8bba 180deg 225deg,#6d9be8 225deg 270deg,#f5a44f 270deg 315deg,#bd7ad5 315deg 360deg);transition:transform 4s cubic-bezier(.12,.78,.12,1)}.wheel-disc span{position:absolute;left:50%;top:50%;width:80px;margin-left:-40px;margin-top:-9px;color:#fff;font:900 10px 'DM Mono';text-shadow:0 1px 4px #4d244d;transform:rotate(var(--a)) translateY(-115px) rotate(calc(-1 * var(--a)))}.wheel-disc span:nth-child(1){--a:22.5deg}.wheel-disc span:nth-child(2){--a:67.5deg}.wheel-disc span:nth-child(3){--a:112.5deg}.wheel-disc span:nth-child(4){--a:157.5deg}.wheel-disc span:nth-child(5){--a:202.5deg}.wheel-disc span:nth-child(6){--a:247.5deg}.wheel-disc span:nth-child(7){--a:292.5deg}.wheel-disc span:nth-child(8){--a:337.5deg}.party-result{margin:15px auto 0;padding:14px;border-radius:15px;background:#421638;color:white;font-weight:800;line-height:1.4;min-height:52px}.blind-instructions{color:#805b76;line-height:1.5}.blind-progress{font:500 11px 'DM Mono';letter-spacing:.15em;color:#c33b83;margin:18px 0 8px}.blind-item{font:800 clamp(22px,5vw,32px) 'Playfair Display';min-height:90px;display:grid;place-items:center;padding:15px;background:#fff;border:1px solid #f6c5db;border-radius:18px}.rank-buttons{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:16px 0}.rank-buttons button{width:48px;height:48px;border-radius:50%;background:#fff;color:#a52d70;border:1px solid #f1b6d2;font:900 16px 'DM Mono'}.rank-buttons button:disabled{opacity:.35}.rank-buttons button:hover{background:#ed3b91;color:white}.party-panel>.btn{margin-top:12px}
+
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
 
 
@@ -132,7 +135,7 @@ button{font:700 12px 'DM Sans';cursor:pointer;border:0}
     </div>
     <div class="actions"><button class="btn" id="addTeam">＋ Legg til lag</button><button class="btn" id="soundToggle" aria-pressed="true">🔊 Lyd på</button><button class="btn" id="reset">↻ Nullstill spill</button></div>
   </section>
-  <section class="chaos-deck" aria-label="Ekstra partyspill"><div class="chaos-head"><div><span class="chaos-kicker">BONUS ROUND · LIVE CHAOS</span><h2>Velg din skjebne. 😈</h2></div><span class="chaos-stamp">NO BRAKES<br>JUST GLITTER</span></div><div class="chaos-buttons"><button class="chaos-btn" id="twisterBtn"><span>🌀</span><b>TWISTER OF DOOM</b><small>Trekk en tilfeldig kroppsdel + farge</small></button><button class="chaos-btn" id="challengeBtn"><span>🎲</span><b>CHAOS CHALLENGE</b><small>En 2026-inspirert partyoppgave</small></button><button class="chaos-btn" id="finaleBtn"><span>👑</span><b>FINAL BOSS</b><small>Start den brutale finalerunden</small></button><button class="chaos-btn" id="roomBtn"><span>👉</span><b>HVEM I ROMMET?</b><small>Pekelek. Ingen er trygge.</small></button><button class="chaos-btn" id="songBtn"><span>🎧</span><b>2026 SOUNDTRACK</b><small>Trekk en låt + gjør oppgaven</small></button></div><div class="chaos-result" id="chaosResult" aria-live="polite"><span class="result-icon">✨</span><span id="chaosText">Trykk på en knapp. Angre er ikke inkludert.</span></div></section>
+  <section class="chaos-deck" aria-label="Ekstra partyspill"><div class="chaos-head"><div><span class="chaos-kicker">BONUS ROUND · LIVE CHAOS</span><h2>Velg din skjebne. 😈</h2></div><span class="chaos-stamp">NO BRAKES<br>JUST GLITTER</span></div><div class="chaos-buttons"><button class="chaos-btn" id="twisterBtn"><span>🌀</span><b>TWISTER OF DOOM</b><small>Trekk en tilfeldig kroppsdel + farge</small></button><button class="chaos-btn" id="challengeBtn"><span>🎲</span><b>CHAOS CHALLENGE</b><small>En 2026-inspirert partyoppgave</small></button><button class="chaos-btn" id="finaleBtn"><span>👑</span><b>FINAL BOSS</b><small>Start den brutale finalerunden</small></button><button class="chaos-btn" id="roomBtn"><span>👉</span><b>MOST LIKELY TO</b><small>Pekelek. Ingen er trygge.</small></button><button class="chaos-btn" id="wheelBtn"><span>🎡</span><b>WHEEL OF CHAOS</b><small>Spin for a surprise fate</small></button><button class="chaos-btn" id="blindBtn"><span>🫣</span><b>BLIND RANK</b><small>Rank five things without knowing what comes next</small></button><button class="chaos-btn" id="songBtn"><span>🎧</span><b>2026 SOUNDTRACK</b><small>Trekk en låt + gjør oppgaven</small></button></div><div class="chaos-result" id="chaosResult" aria-live="polite"><span class="result-icon">✨</span><span id="chaosText">Trykk på en knapp. Angre er ikke inkludert.</span></div></section>
   <section class="board-shell">
     <div class="board" id="board" aria-label="Jeopardy spillebrett"></div>
     <div class="board-note">✦ alle spørsmål og referanser handler om faktiske hendelser i 2026 · velg en poengsum ✦</div>
@@ -151,6 +154,12 @@ button{font:700 12px 'DM Sans';cursor:pointer;border:0}
 </div>
 <div class="fx-stage" id="fxStage" aria-hidden="true"><div class="fx-title" id="fxTitle">LET'S GO!</div><div class="fx-sub" id="fxSub">Nytt spørsmål låses opp</div><div class="fx-emoji" id="fxEmoji">✨</div></div>
 <div class="elf-modal" id="elfModal" role="dialog" aria-modal="true" aria-labelledby="elfHeading"><div class="elf-card"><div class="elf-content"><div class="elf-photo-wrap"><img class="elf-photo" id="elfPhoto" src="assets/elf/user-elf-toast.webp" alt="Rampenissen har funnet på noe rampete"></div><div class="elf-photo-credit" id="elfPhotoCredit">Et ekte rampenissebilde fra dere 💗</div><div class="elf-kicker">🚨 RAMPE-NISSE-ALARM · 5-MINUTTERS KAOS 🚨</div><h2 id="elfHeading">HO HO HOLD UP!</h2><div class="elf-target" id="elfTarget">TEAM DISCO</div><div class="elf-challenge" id="elfChallenge">En rampete utfordring dukker opp her.</div><p class="elf-note" id="elfNote">Valgfri slurk kan alltid byttes med alkoholfri drikke eller utfordringen – ingen press, bare moro 💗</p><button class="btn primary" id="elfDone">Vi tar den! ✨</button> <button class="btn" id="elfSkip">La nissen gå videre</button></div></div></div>
+<div class="party-overlay" id="wheelOverlay" aria-modal="true" role="dialog">
+ <div class="party-panel"><button class="close party-close" data-close="wheelOverlay">×</button><div class="modal-meta">BONUS GAME · FATE IS OUT OF YOUR HANDS</div><h2>🎡 Wheel of Chaos</h2><div class="wheel-pointer">▼</div><div class="wheel-disc" id="wheelDisc"><span>DOUBLE</span><span>STEAL</span><span>LOSE</span><span>CHALLENGE</span><span>SWAP</span><span>JACKPOT</span><span>EVERYONE</span><span>FREE PASS</span></div><button class="btn primary" id="spinWheel">SPIN THE WHEEL</button><div class="party-result" id="wheelResult">The wheel decides. No appeals. 😈</div></div>
+</div>
+<div class="party-overlay" id="blindOverlay" aria-modal="true" role="dialog">
+ <div class="party-panel"><button class="close party-close" data-close="blindOverlay">×</button><div class="modal-meta">BONUS GAME · TRUST YOUR GUT</div><h2>🫣 Blind Rank</h2><p class="blind-instructions">Rank each reveal from 1 (worst) to 5 (best). You only see one item at a time — no changing your mind!</p><div class="blind-progress" id="blindProgress">ITEM 1 OF 5</div><div class="blind-item" id="blindItem">Ready?</div><div class="rank-buttons" id="rankButtons"></div><div class="party-result" id="blindResult">Pick a rank to reveal the next item.</div><button class="btn" id="blindNextSet">New ranking category</button></div>
+</div>
 <div class="toast" id="toast"></div>
 <script>
 // ✨ REDIGER SPØRSMÅLENE HER ✨
@@ -244,7 +253,9 @@ const elfPranks=[
  {text:'{team}: Imitate a sports reporter trying to explain Norway’s 41 Olympic medals in under 10 seconds.',note:'Talk faster. Gesture more.'},
  {text:'{team}: Recap 2026 using only three words and two sound effects. Everyone else has to guess the moment.',note:'Chaos is a valid storytelling technique.'}
 ];
-function showElfPrank(){if(!teams.length)return;beep(260,.3,'sawtooth');const team=teams[Math.floor(Math.random()*teams.length)];const prank=elfPranks[Math.floor(Math.random()*elfPranks.length)];document.getElementById('elfTarget').textContent=team.name+' 👀';document.getElementById('elfChallenge').textContent=prank.text.replaceAll('{team}',team.name);document.getElementById('elfNote').textContent=prank.note+' 💗';const elfPhotos=[
+let elfPrankBag=[];
+function nextElfPrank(){if(!elfPrankBag.length){elfPrankBag=elfPranks.map((_,i)=>i);for(let i=elfPrankBag.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[elfPrankBag[i],elfPrankBag[j]]=[elfPrankBag[j],elfPrankBag[i]];}}return elfPranks[elfPrankBag.pop()];}
+function showElfPrank(){if(!teams.length)return;beep(260,.3,'sawtooth');const team=teams[Math.floor(Math.random()*teams.length)];const prank=nextElfPrank();document.getElementById('elfTarget').textContent=team.name+' 👀';document.getElementById('elfChallenge').textContent=prank.text.replaceAll('{team}',team.name);document.getElementById('elfNote').textContent=prank.note+' 💗';const elfPhotos=[
  {src:'assets/elf/user-elf-toast.webp',credit:'Ditt bilde · rampenissen på toast-oppdrag'},
  {src:'assets/elf/user-elf-toilet.webp',credit:'Ditt bilde · rampenissen og toalettpapirkaos'},
  {src:'assets/elf/user-elf-snowman.webp',credit:'Ditt bilde · rampenissen med snømann'},
@@ -366,6 +377,35 @@ const soundtrack=[
 {song:'En drøm om et menneske',artist:'APHACA',task:'Choose someone and give them an absurdly poetic 2026 tribute.'}
 ];
 document.getElementById('songBtn').onclick=()=>{const track=soundtrack[Math.floor(Math.random()*soundtrack.length)];chaosResult(`🎵 ${track.song} — ${track.artist}. OPPDRAG: ${track.task} (Søk opp låten og sett den på!)`,'🎧');};
+
+// WHEEL OF CHAOS — spin animation plus random consequence.
+const wheelOutcomes=[
+ {label:'DOUBLE POINTS',text:'Your team doubles the points on its next correct Jeopardy answer. Use it wisely.',icon:'💎'},
+ {label:'STEAL 200',text:'Steal 200 points from any team. Choose your victim!',icon:'🦹'},
+ {label:'LOSE 100',text:'Your team loses 100 points. The wheel has spoken.',icon:'💸'},
+ {label:'CHALLENGE',text:'Pick one player to do a 15-second dramatic runway walk. The room scores the performance.',icon:'🎭'},
+ {label:'SCORE SWAP',text:'Swap scores with the team currently in last place. Absolute betrayal.',icon:'🔁'},
+ {label:'JACKPOT +300',text:'Your team gets a bonus 300 points. The universe loves you.',icon:'💰'},
+ {label:'EVERYONE POINTS',text:'Play one round of Most Likely To. The person with most votes gives their team a 100-point bonus.',icon:'👉'},
+ {label:'FREE PASS',text:'You are immune from the next challenge. Enjoy your undeserved privilege.',icon:'🪽'}
+];
+let wheelRotation=0,wheelBusy=false;
+document.getElementById('wheelBtn').onclick=()=>{document.getElementById('wheelOverlay').classList.add('open');};
+document.getElementById('spinWheel').onclick=()=>{if(wheelBusy)return;wheelBusy=true;const idx=Math.floor(Math.random()*wheelOutcomes.length),slice=360/wheelOutcomes.length;const target=(360-(idx*slice+slice/2)+360)%360;const delta=(target-(wheelRotation%360)+360)%360;wheelRotation+=1440+delta;const disc=document.getElementById('wheelDisc');disc.style.transform=`rotate(${wheelRotation}deg)`;document.getElementById('wheelResult').textContent='SPINNING…';beep(420,.15,'triangle');setTimeout(()=>{const o=wheelOutcomes[idx];document.getElementById('wheelResult').textContent=`${o.icon} ${o.label}: ${o.text}`;fanfare();confetti();wheelBusy=false;},4100);};
+
+// BLIND RANK — reveal five items one at a time and lock each rank.
+const blindSets=[
+ {title:'DATING RED FLAGS',items:['Says “I hate drama” on the first date','Still has their ex as their profile picture','Calls every ex “crazy”','Texts “u up?” at 02:46','Has no photos of themselves']},
+ {title:'AFTERPARTY SURVIVAL',items:['Phone battery at 2%','One shoe missing','Someone starts a deep life chat','The playlist switches to sad songs','You realise tomorrow is a workday']},
+ {title:'HOLIDAY PERSONALITIES',items:['The itinerary dictator','The “I know a shortcut” friend','The one who loses their passport','The spontaneous bestie','The friend who is asleep by 21:00']},
+ {title:'2026 MAIN CHARACTER MOMENTS',items:['Going viral by accident','Meeting your celebrity crush','Getting a surprise upgrade','Having a perfect hair day in every photo','A spontaneous trip that actually works out']},
+ {title:'PARTY NIGHT PLOT TWISTS',items:['The quiet one becomes the DJ','Someone orders food for everyone','An ex appears at the venue','The whole group knows the same dance','You end up at a completely different party']}
+];
+let blindSet=null,blindOrder=[],blindIndex=0,blindRanks={};
+function startBlindSet(){blindSet=blindSets[Math.floor(Math.random()*blindSets.length)];blindOrder=[...blindSet.items].sort(()=>Math.random()-.5);blindIndex=0;blindRanks={};renderBlind();}
+function renderBlind(){const itemEl=document.getElementById('blindItem'),progress=document.getElementById('blindProgress'),buttons=document.getElementById('rankButtons'),result=document.getElementById('blindResult');if(blindIndex>=5){itemEl.textContent='ALL FIVE REVEALED!';progress.textContent=blindSet.title+' · COMPLETE';buttons.innerHTML='';const lines=Object.entries(blindRanks).sort((a,b)=>a[1]-b[1]).map(([item,rank])=>`${rank}. ${item}`);result.textContent=lines.join('  ·  ');return;}progress.textContent=`${blindSet.title} · ITEM ${blindIndex+1} OF 5`;itemEl.textContent=blindOrder[blindIndex];result.textContent='Choose an unused rank. No peeking at the next one!';buttons.innerHTML='';[1,2,3,4,5].forEach(rank=>{const b=document.createElement('button');b.textContent=rank;b.disabled=Object.values(blindRanks).includes(rank);b.onclick=()=>{blindRanks[blindOrder[blindIndex]]=rank;blindIndex++;renderBlind();beep(650,.08);};buttons.appendChild(b);});}
+document.getElementById('blindBtn').onclick=()=>{startBlindSet();document.getElementById('blindOverlay').classList.add('open');};document.getElementById('blindNextSet').onclick=startBlindSet;
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.close).classList.remove('open'));
 
 // Tiny interaction sounds across the game.
 document.getElementById('addTeam').addEventListener('click',()=>beep(740));
