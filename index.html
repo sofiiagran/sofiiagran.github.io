@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffd9e8">
-<title>NYTTÅRS-JEOPARDY ✦</title>
+<title>NYTTÅRS-JEOPARDY 2026 · UNHINGED GLITTER</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;1,700;1,800&display=swap');
 :root{--pink:#ffb8d2;--hot:#ff4f9a;--pale:#fff0f6;--cream:#fffaf5;--ink:#31172d;--purple:#7651a8;--gold:#ffd36e;--muted:#946d86}
@@ -90,82 +90,102 @@ button{font:700 12px 'DM Sans';cursor:pointer;border:0}
 .elf-modal{position:fixed;inset:0;z-index:40;display:none;align-items:center;justify-content:center;padding:18px;background:#211027c9;backdrop-filter:blur(12px)}.elf-modal.open{display:flex;animation:fxFade .3s ease}
 .elf-card{position:relative;width:min(560px,100%);padding:30px 26px 25px;text-align:center;border-radius:30px;border:2px solid #fff;background:radial-gradient(circle at 50% 0,#fff,#ffe1ef 60%,#f9c4dc);box-shadow:0 25px 100px #09020b88;overflow:hidden;animation:elfEnter .65s cubic-bezier(.2,1.5,.4,1)}
 .elf-card:before{content:"";position:absolute;inset:-50%;background:repeating-conic-gradient(#ff6aa51c 0 7deg,transparent 7deg 15deg);animation:spin 18s linear infinite}
-.elf-content{position:relative;z-index:1}.elf-face{font-size:90px;display:block;filter:drop-shadow(0 8px 8px #a7437c40);animation:elfDance .6s ease-in-out infinite alternate}
+.elf-content{position:relative;z-index:1}.elf-photo-wrap{width:min(100%,330px);height:210px;margin:0 auto 18px;border:5px solid #fff;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,#ffe4ef,#f7c6df);box-shadow:0 12px 32px #7e315326;transform:rotate(-1deg);animation:elfEnter .55s cubic-bezier(.2,.8,.2,1) both}
+.elf-photo{width:100%;height:100%;display:block;object-fit:cover;object-position:center 45%}
+.elf-photo-credit{font:10px 'DM Mono';color:#a76e90;margin:-10px auto 14px;max-width:400px}
+.elf-photo-credit a{color:#a34e7c;text-decoration:underline}
+.elf-face{font-size:90px;display:block;filter:drop-shadow(0 8px 8px #a7437c40);animation:elfDance .6s ease-in-out infinite alternate}
 .elf-kicker{font:500 10px 'DM Mono';letter-spacing:.2em;color:#a34e7c;text-transform:uppercase;margin-top:6px}.elf-card h2{font:900 clamp(30px,7vw,48px) 'DM Sans';letter-spacing:-.06em;margin:9px 0;color:#401b39}.elf-target{display:inline-block;padding:8px 15px;border-radius:99px;background:#fff;color:#e23e8c;font:800 14px 'DM Mono';box-shadow:0 5px 18px #b84b8020}.elf-challenge{font:700 clamp(17px,3.8vw,22px) 'Playfair Display';line-height:1.35;color:#60334f;margin:19px auto 10px;max-width:430px}.elf-note{font-size:12px;color:#9b6d88;line-height:1.5;max-width:420px;margin:0 auto 20px}.elf-card .btn{padding:13px 18px}.elf-card .btn.primary{background:#d92f83;border-color:#d92f83}@keyframes elfEnter{from{transform:translateY(60px) rotate(-7deg) scale(.75);opacity:0}to{transform:none;opacity:1}}@keyframes elfDance{from{transform:rotate(-9deg) translateY(0)}to{transform:rotate(9deg) translateY(-9px)}}
+
+.room-prompt{font-size:clamp(18px,3.5vw,24px);line-height:1.35}
+.music-link{display:inline-block;margin-top:8px;color:#ffd4e8;text-decoration:underline;font-size:12px}
+@media(max-width:700px){.chaos-buttons{grid-template-columns:1fr 1fr}.chaos-btn{min-height:105px}}
+
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+
+
+/* VERSION 5 · PINK UNHINGED PARTY MODE */
+:root{--hot:#ff268c;--ink:#35102e;--pink:#ffadd0}
+.chaos-deck{margin:22px 0 18px;padding:20px;border-radius:25px;background:linear-gradient(130deg,#fff8fcdd,#ffd5e9dd);border:1px solid #fff;box-shadow:0 18px 45px #b53b7a20;position:relative;overflow:hidden}
+.chaos-deck:after{content:'✦';position:absolute;right:23%;top:-30px;font-size:120px;color:#fff7;transform:rotate(18deg);pointer-events:none}
+.chaos-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.chaos-kicker{font:500 10px 'DM Mono';letter-spacing:.2em;color:#d02c83}.chaos-head h2{margin:5px 0 15px;font-size:clamp(22px,4vw,30px);letter-spacing:-.05em}.chaos-stamp{font:900 10px 'DM Mono';text-align:center;letter-spacing:.1em;color:#fff;background:#ed3b91;padding:10px 12px;border-radius:50%;transform:rotate(10deg);box-shadow:0 4px 0 #a92669}
+.chaos-buttons{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.chaos-btn{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:5px;padding:15px;border-radius:17px;background:#fff;border:1px solid #ffd1e4;color:#53213f;box-shadow:0 5px 0 #efb4d0;transition:.2s}.chaos-btn:hover{transform:translateY(-4px) rotate(-1deg);box-shadow:0 9px 0 #efb4d0}.chaos-btn span{font-size:27px}.chaos-btn b{font:900 12px 'DM Sans';letter-spacing:.02em}.chaos-btn small{font:11px 'DM Sans';color:#95627f;line-height:1.35}.chaos-result{margin-top:13px;padding:14px 16px;border-radius:15px;background:#421638;color:white;display:flex;align-items:center;gap:12px;min-height:58px;font-weight:700;line-height:1.4;box-shadow:inset 0 0 25px #ff5ca833}.result-icon{font-size:24px}.chaos-result.pop{animation:resultPop .45s cubic-bezier(.2,1.5,.4,1)}@keyframes resultPop{from{transform:scale(.92);filter:brightness(1.7)}to{transform:scale(1);filter:none}}
+.sound-note{font:10px 'DM Mono';color:#a76e90;align-self:center}
+@media(max-width:700px){.chaos-buttons{grid-template-columns:1fr}.chaos-btn{display:grid;grid-template-columns:36px 1fr;align-items:center}.chaos-btn span{grid-row:span 2}.chaos-btn small{grid-column:2}.chaos-deck{padding:14px}.actions{flex-wrap:wrap}.actions .btn{flex:1}}
 
 </style>
 </head>
 <body>
 <div class="disco" aria-hidden="true"></div><span class="sparkle s1">✧</span><span class="sparkle s2">✦</span><span class="sparkle s3">✧</span><span class="sparkle s4">✦</span>
 <main class="wrap">
-  <div class="topline"><span class="pill">✦ 31.12 · årets siste kveld</span><span>THE GLITTER EDITION · Nº 2026</span></div>
+  <div class="topline"><span class="pill">✦ 31.12 · årets siste kveld</span><span>2026 YEAR IN REVIEW · UNHINGED GLITTER</span></div>
   <header class="hero">
     <span class="hero-deco left">🥂</span><span class="hero-deco right">🪩</span>
     <div class="eyebrow">✧ samle gjengen · test kunnskapen · skål ✧</div>
     <h1>NYTTÅRS<br><span class="script">Jeopardy!</span></h1>
-    <p class="subtitle">Fem kategorier. Masse glitter. Én vinner.<br>Velg en rute, svar smart – og gå inn i det nye året som quiz-legende.</p>
+    <p class="subtitle">2026 var et helt normalt år? Absolutt ikke.<br>For 24–25-åringer med null impulskontroll, full nostalgi og en discokule med altfor mye makt.</p>
   </header>
   <section class="toolbar">
     <div class="teams" id="teams">
       <div class="team"><input aria-label="Lag 1 navn" value="Team Disco"><span class="score" id="score0">0</span></div>
       <div class="team"><input aria-label="Lag 2 navn" value="Team Glitter"><span class="score" id="score1">0</span></div>
     </div>
-    <div class="actions"><button class="btn" id="addTeam">＋ Legg til lag</button><button class="btn" id="reset">↻ Nullstill spill</button></div>
+    <div class="actions"><button class="btn" id="addTeam">＋ Legg til lag</button><button class="btn" id="soundToggle" aria-pressed="true">🔊 Lyd på</button><button class="btn" id="reset">↻ Nullstill spill</button></div>
   </section>
+  <section class="chaos-deck" aria-label="Ekstra partyspill"><div class="chaos-head"><div><span class="chaos-kicker">BONUS ROUND · LIVE CHAOS</span><h2>Velg din skjebne. 😈</h2></div><span class="chaos-stamp">NO BRAKES<br>JUST GLITTER</span></div><div class="chaos-buttons"><button class="chaos-btn" id="twisterBtn"><span>🌀</span><b>TWISTER OF DOOM</b><small>Trekk en tilfeldig kroppsdel + farge</small></button><button class="chaos-btn" id="challengeBtn"><span>🎲</span><b>CHAOS CHALLENGE</b><small>En 2026-inspirert partyoppgave</small></button><button class="chaos-btn" id="finaleBtn"><span>👑</span><b>FINAL BOSS</b><small>Start den brutale finalerunden</small></button><button class="chaos-btn" id="roomBtn"><span>👉</span><b>HVEM I ROMMET?</b><small>Pekelek. Ingen er trygge.</small></button><button class="chaos-btn" id="songBtn"><span>🎧</span><b>2026 SOUNDTRACK</b><small>Trekk en låt + gjør oppgaven</small></button></div><div class="chaos-result" id="chaosResult" aria-live="polite"><span class="result-icon">✨</span><span id="chaosText">Trykk på en knapp. Angre er ikke inkludert.</span></div></section>
   <section class="board-shell">
     <div class="board" id="board" aria-label="Jeopardy spillebrett"></div>
-    <div class="board-note">✦ velg en poengsum for å åpne spørsmålet ✦</div>
+    <div class="board-note">✦ alle spørsmål og referanser handler om faktiske hendelser i 2026 · velg en poengsum ✦</div>
   </section>
-  <div class="footer"><span class="star">✧</span> good vibes · great minds · midnight magic <span class="star">✧</span></div>
+  <div class="footer"><span class="star">✧</span> 2026 happened. You survived. Now prove it. <span class="star">✧</span></div>
 </main>
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="question">
  <div class="dialog">
   <button class="close" id="close" aria-label="Lukk">×</button>
   <div class="modal-meta" id="modalCategory">KATEGORI</div><div class="points" id="modalPoints">100 POENG</div>
   <div class="question" id="question">Spørsmålstekst</div>
-  <div class="answer" id="answer"><strong>SVAR ✨</strong><br><span id="answerText"></span></div>
+  <div class="answer" id="answer"><strong>ANSWER ✨</strong><br><span id="answerText"></span></div>
   <div class="dialog-actions"><button class="btn primary" id="reveal">Vis fasit ✨</button><button class="btn" id="next">Lukk spørsmål</button></div>
   <div class="award"><span id="awardHint">Gi poeng til laget som svarte</span><div id="awardButtons"></div></div>
  </div>
 </div>
 <div class="fx-stage" id="fxStage" aria-hidden="true"><div class="fx-title" id="fxTitle">LET'S GO!</div><div class="fx-sub" id="fxSub">Nytt spørsmål låses opp</div><div class="fx-emoji" id="fxEmoji">✨</div></div>
-<div class="elf-modal" id="elfModal" role="dialog" aria-modal="true" aria-labelledby="elfHeading"><div class="elf-card"><div class="elf-content"><span class="elf-face" id="elfFace">🧝‍♀️</span><div class="elf-kicker">🚨 RAMPE-NISSE-ALARM · 5-MINUTTERS KAOS 🚨</div><h2 id="elfHeading">HO HO HOLD UP!</h2><div class="elf-target" id="elfTarget">TEAM DISCO</div><div class="elf-challenge" id="elfChallenge">En rampete utfordring dukker opp her.</div><p class="elf-note" id="elfNote">Valgfri slurk kan alltid byttes med alkoholfri drikke eller utfordringen – ingen press, bare moro 💗</p><button class="btn primary" id="elfDone">Vi tar den! ✨</button> <button class="btn" id="elfSkip">La nissen gå videre</button></div></div></div>
+<div class="elf-modal" id="elfModal" role="dialog" aria-modal="true" aria-labelledby="elfHeading"><div class="elf-card"><div class="elf-content"><div class="elf-photo-wrap"><img class="elf-photo" id="elfPhoto" src="assets/elf/user-elf-toast.webp" alt="Rampenissen har funnet på noe rampete"></div><div class="elf-photo-credit" id="elfPhotoCredit">Et ekte rampenissebilde fra dere 💗</div><div class="elf-kicker">🚨 RAMPE-NISSE-ALARM · 5-MINUTTERS KAOS 🚨</div><h2 id="elfHeading">HO HO HOLD UP!</h2><div class="elf-target" id="elfTarget">TEAM DISCO</div><div class="elf-challenge" id="elfChallenge">En rampete utfordring dukker opp her.</div><p class="elf-note" id="elfNote">Valgfri slurk kan alltid byttes med alkoholfri drikke eller utfordringen – ingen press, bare moro 💗</p><button class="btn primary" id="elfDone">Vi tar den! ✨</button> <button class="btn" id="elfSkip">La nissen gå videre</button></div></div></div>
 <div class="toast" id="toast"></div>
 <script>
 // ✨ REDIGER SPØRSMÅLENE HER ✨
 // Hver kategori må ha fem spørsmål (100–500 poeng). Bytt ut placeholder-tekst og fasit.
 const categories = [
- { name:"🇳🇴 Norge", questions:[
-  ["PLACEHOLDER: Et spørsmål om Norge på 100 poeng?","PLACEHOLDER: Svar"],
-  ["PLACEHOLDER: Et spørsmål om Norge på 200 poeng?","PLACEHOLDER: Svar"],
-  ["PLACEHOLDER: Et spørsmål om Norge på 300 poeng?","PLACEHOLDER: Svar"],
-  ["PLACEHOLDER: Et spørsmål om Norge på 400 poeng?","PLACEHOLDER: Svar"],
-  ["PLACEHOLDER: Et spørsmål om Norge på 500 poeng?","PLACEHOLDER: Svar"]]},
- { name:"🇩🇰 Danmark", questions:[
-  ["PLACEHOLDER: Et spørsmål om Danmark på 100 poeng?","PLACEHOLDER: Svar"],
-  ["PLACEHOLDER: Et spørsmål om Danmark på 200 poeng?","PLACEHOLDER: Svar"],
-  ["PLACEHOLDER: Et spørsmål om Danmark på 300 poeng?","PLACEHOLDER: Svar"],
-  ["PLACEHOLDER: Et spørsmål om Danmark på 400 poeng?","PLACEHOLDER: Svar"],
-  ["PLACEHOLDER: Et spørsmål om Danmark på 500 poeng?","PLACEHOLDER: Svar"]]},
- { name:"💿 Popkultur", questions:[
-  ["PLACEHOLDER: Et spørsmål om popkultur på 100 poeng?","PLACEHOLDER: Svar"],
-  ["PLACEHOLDER: Et spørsmål om popkultur på 200 poeng?","PLACEHOLDER: Svar"],
-  ["PLACEHOLDER: Et spørsmål om popkultur på 300 poeng?","PLACEHOLDER: Svar"],
-  ["PLACEHOLDER: Et spørsmål om popkultur på 400 poeng?","PLACEHOLDER: Svar"],
-  ["PLACEHOLDER: Et spørsmål om popkultur på 500 poeng?","PLACEHOLDER: Svar"]]},
- { name:"🕵️ Hvem er dette?", questions:[
-  ["PLACEHOLDER: Et spørsmål: Hvem er dette? (100 poeng)","PLACEHOLDER: Navn"],
-  ["PLACEHOLDER: Et spørsmål: Hvem er dette? (200 poeng)","PLACEHOLDER: Navn"],
-  ["PLACEHOLDER: Et spørsmål: Hvem er dette? (300 poeng)","PLACEHOLDER: Navn"],
-  ["PLACEHOLDER: Et spørsmål: Hvem er dette? (400 poeng)","PLACEHOLDER: Navn"],
-  ["PLACEHOLDER: Et spørsmål: Hvem er dette? (500 poeng)","PLACEHOLDER: Navn"]]},
- { name:"🪩 Grip discokulen", questions:[
-  ["PLACEHOLDER: En morsom nyttårs-challenge på 100 poeng!","PLACEHOLDER: Godkjent challenge / svar"],
-  ["PLACEHOLDER: En morsom nyttårs-challenge på 200 poeng!","PLACEHOLDER: Godkjent challenge / svar"],
-  ["PLACEHOLDER: En morsom nyttårs-challenge på 300 poeng!","PLACEHOLDER: Godkjent challenge / svar"],
-  ["PLACEHOLDER: En morsom nyttårs-challenge på 400 poeng!","PLACEHOLDER: Godkjent challenge / svar"],
-  ["PLACEHOLDER: En morsom nyttårs-challenge på 500 poeng!","PLACEHOLDER: Godkjent challenge / svar"]]}
+ { name:"🇳🇴 NORWAY: WHAT A YEAR", questions:[
+  ["Johannes Høsflot Klæbo won every cross-country event he entered at the 2026 Winter Olympics. How many gold medals did he win?","Six gold medals — the first athlete ever to win six golds at a single Winter Olympics."],
+  ["How many total medals did Norway win at the Milano Cortina 2026 Winter Olympics?","41 medals, including 18 gold."],
+  ["Which Norwegian football club stunned Europe by beating Inter in the Champions League in February 2026?","Bodø/Glimt."],
+  ["Which Norwegian film won the Academy Award for Best International Feature Film in March 2026?","Sentimental Value (Affeksjonsverdi)."],
+  ["Which Norwegian footballer scored both goals when Norway beat Brazil 2–1 at the 2026 World Cup on July 5?","Erling Braut Haaland."]] },
+ { name:"🇩🇰 DENMARK: DANISH DRAMA", questions:[
+  ["Which country did Denmark beat 34–27 in the final to win the 2026 Men's European Handball Championship on February 1?","Germany."],
+  ["Which Danish club won the Danish Superliga in May 2026, its first title since 1986?","AGF (Aarhus Gymnastikforening)."],
+  ["Which Danish badminton star announced his retirement on April 15, 2026?","Viktor Axelsen."],
+  ["Which prime minister began a third term after Denmark's 2026 election?","Mette Frederiksen."],
+  ["Which self-governing territory was at the centre of Denmark's diplomatic dispute with the United States in early 2026?","Greenland."]] },
+ { name:"📱 THE INTERNET BROKE IN 2026", questions:[
+  ["What was the nostalgic TikTok trend that made everyone want to go back to 2016?","“2026 is the new 2016.”"],
+  ["Which huge video game became one of 2026's major cultural moments and influenced music listening?","Grand Theft Auto VI (GTA VI)."],
+  ["Which artist teamed up with Burna Boy on “Dai Dai”, a major 2026 football anthem?","Shakira."],
+  ["Which artist was named Spotify's Global Top Artist for the fifth time in 2026?","Bad Bunny."],
+  ["Which kind of music saw a major global boost in 2026, with house among the growing genres?","Underground and niche music scenes, including house music. Accept: house."]] },
+ { name:"🕵️ WHO'S THAT 2026 ICON?", questions:[
+  ["I won six cross-country skiing gold medals at Milano Cortina and became the most decorated Winter Olympian by gold medals. Who am I?","Johannes Høsflot Klæbo."],
+  ["I'm Danish, was named MVP and top scorer at the 2026 Men's European Handball Championship with 68 goals. Who am I?","Mathias Gidsel."],
+  ["I'm Norwegian and scored twice against Brazil at the 2026 FIFA World Cup. Who am I?","Erling Braut Haaland."],
+  ["I'm the Danish prime minister who continued into a third term after the March 2026 election. Who am I?","Mette Frederiksen."],
+  ["I'm the artist who teamed up with Burna Boy on “Dai Dai”, one of 2026's big football songs. Who am I?","Shakira."]] },
+ { name:"🪩 GRAB THE DISCO BALL: 2026 EDITION", questions:[
+  ["KLÆBO MODE: Celebrate as if you have just won your SIXTH Olympic gold medal. Keep a straight face for 10 seconds.","Use your whole body. The other teams vote for the best celebration."],
+  ["DANISH HANDBALL: Two players must commentate on an ordinary object as if it were the final second of the European Championship final.","At least 15 seconds of intense sports commentary."],
+  ["WORLD CUP PRESS CONFERENCE: Answer three questions from the group as if you have just beaten Brazil 2–1.","The answers must be wildly exaggerated, confident and completely unserious."],
+  ["EUROVISION CHAOS: Perform a 10-second victory song for Bulgaria without saying the word “Bulgaria”.","The group must guess what you are celebrating."],
+  ["GTA VI MAIN CHARACTER: Walk across the room in slow motion like the main character in a video game trailer. Add your own sound effects.","At least three sound effects and one dramatic turn."]] }
 ];
 const values=[100,200,300,400,500];
 let teams=[{name:"Team Disco",score:0},{name:"Team Glitter",score:0}], used=new Set(), awarded=new Map(), active=null;
@@ -207,24 +227,40 @@ const fxLooks=[
  {cls:'disco-fx',emoji:'🪩',title:'GRIP DISCOKULEN!',sub:'Disco inferno · alle på dansegulvet'}
 ];
 function categoryFX(ci,done){
- const f=fxLooks[ci];fxStage.className='fx-stage active '+f.cls;
+ const f=fxLooks[ci];beep(ci===4?880:560,.12,'triangle');fxStage.className='fx-stage active '+f.cls;
  document.getElementById('fxTitle').textContent=f.title;document.getElementById('fxSub').textContent=f.sub;document.getElementById('fxEmoji').textContent=f.emoji;
  if(ci===4){confetti();setTimeout(()=>confetti(),350);}
  setTimeout(()=>{fxStage.className='fx-stage';done();},ci===4?1750:1150);
 }
 function sparkBurst(el){const r=el.getBoundingClientRect();for(let i=0;i<12;i++){const x=document.createElement('span');x.className='fx-spark';x.textContent=['✦','✧','★','♡'][i%4];x.style.left=(r.left+r.width/2)+'px';x.style.top=(r.top+r.height/2)+'px';x.style.setProperty('--dx',(Math.cos(i*Math.PI/6)*95)+'px');x.style.setProperty('--dy',(Math.sin(i*Math.PI/6)*95)+'px');document.body.appendChild(x);setTimeout(()=>x.remove(),1000);}}
 const elfPranks=[
- {text:'Alle på {team}: ta en valgfri liten slurk – eller gjør 5 sekunders dramatisk catwalk gjennom rommet.',note:'Slurk er helt valgfritt. Alkoholfri skål teller 100 %!'},
- {text:'{team}: pek ut kveldens mest sannsynlige reality-TV-deltaker. Personen må holde en 10 sekunders takketale.',note:'Ingen slurk nødvendig – bare stjernestatus.'},
- {text:'{team}: ta en valgfri slurk ELLER gjør deres beste nyttårsdans i 10 sekunder. Resten av rommet er jury.',note:'Vann, brus eller alkoholfri drikke er like god skål!'},
- {text:'{team}: velg en person som må snakke med dansk aksent helt til neste spørsmål.',note:'Bonuspoeng for innsats og null krav om drikke.'},
- {text:'{team}: alle må finne på et nytt artistnavn til personen til venstre. Stem frem det beste!',note:'Nissen krever kreativitet, ikke alkohol.'},
- {text:'{team}: skål med valgfri drikke og gi en overdreven kompliment til laget på motsatt side.',note:'En alkoholfri skål er like gyldig.'},
- {text:'{team}: gjør en synkron slow-motion feiring som om dere nettopp vant Eurovision.',note:'Nissen elsker showmanship.'},
- {text:'{team}: ta en valgfri slurk ELLER syng refrenget fra en sang alle kjenner – helt alene.',note:'Velg selv. Vann og alkoholfritt er alltid med på festen.'},
- {text:'{team}: velg kveldens DJ. DJ-en må spille luftgitar i 8 sekunder.',note:'Ingen drikkepress – bare kaos.'}
+ {text:'{team}: Recreate Klæbo’s sixth Olympic gold celebration in slow motion. Everyone else is the commentary panel.',note:'2026 mode: six golds, zero modesty.'},
+ {text:'{team}: Give a 10-second press conference after Denmark wins the European Handball Championship. Journalists: ask ridiculous questions!',note:'Answer as if you just beat Germany 34–27.'},
+ {text:'{team}: Commentate dramatically on someone taking a sip of water as if Haaland has just scored against Brazil.',note:'Full World Cup commentator energy required.'},
+ {text:'{team}: Invent a 2026 TikTok trend on the spot. Theme: “2026 is the new 2016”.',note:'You have 15 seconds. No planning.'},
+ {text:'{team}: Give a victory speech as if AGF has just won the league after 40 years. At least one fake tear is required.',note:'Aarhus celebration, but make it theatrical.'},
+ {text:'{team}: Act out Bulgaria winning Eurovision without saying a single word. Everyone else has to guess.',note:'Bigger arm movements = better.'},
+ {text:'{team}: Make a GTA VI trailer entrance into the room. Three sound effects are mandatory.',note:'Main character energy or nothing.'},
+ {text:'{team}: Imitate a sports reporter trying to explain Norway’s 41 Olympic medals in under 10 seconds.',note:'Talk faster. Gesture more.'},
+ {text:'{team}: Recap 2026 using only three words and two sound effects. Everyone else has to guess the moment.',note:'Chaos is a valid storytelling technique.'}
 ];
-function showElfPrank(){if(!teams.length)return;const team=teams[Math.floor(Math.random()*teams.length)];const prank=elfPranks[Math.floor(Math.random()*elfPranks.length)];document.getElementById('elfTarget').textContent=team.name+' 👀';document.getElementById('elfChallenge').textContent=prank.text.replaceAll('{team}',team.name);document.getElementById('elfNote').textContent=prank.note+' 💗';document.getElementById('elfFace').textContent=Math.random()>.5?'🧝‍♀️':'🧝‍♂️';document.getElementById('elfModal').classList.add('open');confetti();}
+function showElfPrank(){if(!teams.length)return;beep(260,.3,'sawtooth');const team=teams[Math.floor(Math.random()*teams.length)];const prank=elfPranks[Math.floor(Math.random()*elfPranks.length)];document.getElementById('elfTarget').textContent=team.name+' 👀';document.getElementById('elfChallenge').textContent=prank.text.replaceAll('{team}',team.name);document.getElementById('elfNote').textContent=prank.note+' 💗';const elfPhotos=[
+ {src:'assets/elf/user-elf-toast.webp',credit:'Ditt bilde · rampenissen på toast-oppdrag'},
+ {src:'assets/elf/user-elf-toilet.webp',credit:'Ditt bilde · rampenissen og toalettpapirkaos'},
+ {src:'assets/elf/user-elf-snowman.webp',credit:'Ditt bilde · rampenissen med snømann'},
+ {src:'https://i.pinimg.com/originals/13/1a/12/131a12f72a787b478536a8d88cd92e25.jpg',credit:'Ekte Elf on the Shelf-popcornkaos · Pinterest'},
+ {src:'https://images.squarespace-cdn.com/content/v1/5e390ef89759e55d8522e5d2/1726086769543-R80ZMQYFTPA83DKKIDZT/elf%2Begg%2Bprank%2Bidea.JPG?format=750w',credit:'Ekte egg-prank · Ashley French'},
+ {src:'https://i.pinimg.com/originals/a2/c7/10/a2c710e65e5fa397747579d628e541df.jpg',credit:'Ekte spaghetti-prank · Pinterest'},
+ {src:'https://i.pinimg.com/originals/c7/b6/94/c7b694b1160c06e5bfe808d2ca0a5df3.jpg',credit:'Ekte tape-prank · Pinterest'}
+];
+let lastElfPhoto=-1;
+function pickElfPhoto(){
+ let idx;do{idx=Math.floor(Math.random()*elfPhotos.length)}while(elfPhotos.length>1&&idx===lastElfPhoto);
+ lastElfPhoto=idx;const photo=elfPhotos[idx],img=document.getElementById('elfPhoto'),credit=document.getElementById('elfPhotoCredit');
+ img.onerror=()=>{img.onerror=null;img.src='assets/elf/user-elf-toast.webp';credit.textContent='Et av deres egne rampenissebilder 💗';};
+ img.src=photo.src;img.alt='Ekte rampenissebilde';credit.textContent=photo.credit;
+}
+pickElfPhoto();document.getElementById('elfModal').classList.add('open');confetti();}
 document.getElementById('elfDone').onclick=()=>{document.getElementById('elfModal').classList.remove('open');toast('Rampenissen er fornøyd. Foreløpig. 😈');};
 document.getElementById('elfSkip').onclick=()=>{document.getElementById('elfModal').classList.remove('open');toast('Nissen noterer seg dette... 👀');};
 // First surprise arrives five minutes after the page opens, then every five minutes.
@@ -235,10 +271,10 @@ function openQuestion(ci,qi,key){
  document.getElementById('modalCategory').textContent=categories[ci].name;
  document.getElementById('modalPoints').textContent=values[qi]+' POENG';
  document.getElementById('question').textContent=q;document.getElementById('answerText').textContent=a;
- document.getElementById('answer').classList.remove('show');document.getElementById('reveal').textContent='Vis fasit ✨';
+ document.getElementById('answer').classList.remove('show');document.getElementById('reveal').textContent='Reveal answer ✨';
  const previousWinner=awarded.get(key);
  document.getElementById('awardHint').textContent=previousWinner!==undefined?`Nåværende vinner: ${teams[previousWinner]?.name||'ukjent lag'}. Velg et lag under for å endre.`:'Gi poeng til laget som svarte riktig.';
- modal.classList.add('open');renderTeams();
+ modal.classList.add('open');renderTeams();beep(700,.13,'sine');
 }
 function closeQuestion(){modal.classList.remove('open');}
 function award(i){
@@ -247,9 +283,9 @@ function award(i){
  if(oldWinner!==undefined){teams[oldWinner].score-=points;}
  teams[i].score+=points;awarded.set(active.key,i);used.add(active.key);
  const changed=oldWinner!==undefined&&oldWinner!==i;
- render();confetti();toast(changed?`Vinner endret! ${teams[i].name} får ${points} poeng ✨`:`${teams[i].name} fikk ${points} poeng! ✨`);closeQuestion();
+ render();confetti();fanfare();toast(changed?`Vinner endret! ${teams[i].name} får ${points} poeng ✨`:`${teams[i].name} fikk ${points} poeng! ✨`);closeQuestion();
 }
-document.getElementById('reveal').onclick=()=>{document.getElementById('answer').classList.toggle('show');document.getElementById('reveal').textContent=document.getElementById('answer').classList.contains('show')?'Skjul fasit':'Vis fasit ✨';};
+document.getElementById('reveal').onclick=()=>{document.getElementById('answer').classList.toggle('show');document.getElementById('reveal').textContent=document.getElementById('answer').classList.contains('show')?'Hide answer':'Reveal answer ✨';};
 document.getElementById('close').onclick=closeQuestion;document.getElementById('next').onclick=()=>{if(active)used.add(active.key);render();closeQuestion();};
 modal.addEventListener('click',e=>{if(e.target===modal)closeQuestion();});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeQuestion();});
@@ -260,6 +296,81 @@ document.getElementById('reset').onclick=()=>{
 };
 let toastTimer;function toast(msg){const el=document.getElementById('toast');el.textContent=msg;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2300);}
 function confetti(){for(let i=0;i<55;i++){const p=document.createElement('i');p.className='confetti';p.style.left=Math.random()*100+'vw';p.style.background=['#ff5da2','#ffd36e','#a87bd4','#fff','#ff9bc5'][i%5];p.style.animationDelay=Math.random()*.5+'s';p.style.transform=`rotate(${Math.random()*360}deg)`;document.body.appendChild(p);setTimeout(()=>p.remove(),3500);}}
+
+// VERSION 5: sound effects (only after user interaction), Twister, challenge roulette and finale.
+let soundOn=true, audioCtx=null;
+function beep(freq=660,duration=.11,type='sine',volume=.045){if(!soundOn)return;try{audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==='suspended')audioCtx.resume();const o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type=type;o.frequency.setValueAtTime(freq,audioCtx.currentTime);g.gain.setValueAtTime(volume,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+duration);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+duration);}catch(e){}}
+function fanfare(){[523,659,784,1047].forEach((f,i)=>setTimeout(()=>beep(f,.2,'triangle',.06),i*105));}
+document.getElementById('soundToggle').onclick=()=>{soundOn=!soundOn;document.getElementById('soundToggle').textContent=soundOn?'🔊 Lyd på':'🔇 Lyd av';document.getElementById('soundToggle').setAttribute('aria-pressed',String(soundOn));if(soundOn)fanfare();};
+const limbs=['RIGHT HAND','LEFT HAND','RIGHT FOOT','LEFT FOOT','FOREHEAD (yes, seriously)','ELBOW'];
+const colors=[['PINK','#ff4f9a'],['RED','#ff4545'],['YELLOW','#ffd84a'],['BLUE','#559bff'],['GREEN','#54c98b'],['PURPLE','#9c6bdf']];
+const challenges=[
+'Create an 8-second TikTok dance as if “2026 is the new 2016” is the most important message in human history.',
+'Imitate Klæbo’s Olympic victory interview. You have won six golds and are still being ridiculously humble.',
+'Give a dramatic press conference after your team beats Brazil. Take two questions from the group.',
+'Commentate on someone opening a bag of crisps as if Denmark has just won the handball final.',
+'Create a human disco ball with two other people. Everyone must sparkle and spin for five seconds.',
+'Perform the chorus of any song as if you are on the 2026 Eurovision stage.',
+'React to someone saying your name as if your GTA VI wanted level has just gone up. No words, only body language.',
+'Give a 15-second acceptance speech to AGF for winning the league. Act like the club’s biggest fan.',
+'Describe 2026 using three sound effects. The others have to guess the moment.',
+'Do a slow-motion VAR review of an ordinary high-five. Deliver your verdict with complete authority.',
+'Choose the room’s “main character” and give them a 10-second runway walk to applause.',
+'Turn yourself into a 2016 version: pose, catchphrase and imaginary Instagram caption included.',
+'Call an imaginary ex and explain why 2026 has turned you into a completely new person.',
+'Get the entire room to perform a synchronised dance in eight seconds. You are the choreographer.'
+];
+function chaosResult(text,icon='💥'){const box=document.getElementById('chaosResult');document.getElementById('chaosText').textContent=text;box.querySelector('.result-icon').textContent=icon;box.classList.remove('pop');void box.offsetWidth;box.classList.add('pop');fanfare();confetti();}
+document.getElementById('twisterBtn').onclick=()=>{const limb=limbs[Math.floor(Math.random()*limbs.length)],c=colors[Math.floor(Math.random()*colors.length)];chaosResult(`${limb} → ${c[0]}! Find that colour in the room (or on the Twister mat). Hold the position while the next team takes a turn.`, '🌀');document.getElementById('chaosResult').style.borderLeft=`8px solid ${c[1]}`;};
+document.getElementById('challengeBtn').onclick=()=>chaosResult(challenges[Math.floor(Math.random()*challenges.length)],'🎲');
+document.getElementById('finaleBtn').onclick=()=>{const leader=[...teams].sort((a,b)=>b.score-a.score)[0];chaosResult(`FINAL BOSS: ${leader.name} is leading with ${leader.score} points. Every team picks one representative. Each gets 20 seconds to mime a 2026 moment. Correct guess = +500 points. Tie? Dance-off.`, '👑');fanfare();};
+
+// WHO IN THE ROOM? — tailored to a 24–25-year-old friend group.
+const roomPrompts=[
+'Point at the person most likely to wake up on January 1 and ask: “What happened last night?”',
+'Point at the person who could turn a 15-minute trip to the shop into a three-hour social event.',
+'Point at the person most likely to fall for someone they met on holiday and call it “just a vibe”.',
+'Point at the person who always says “just one drink” and never means it.',
+'Point at the person who would last longest on a reality show — and the person who would be voted off first.',
+'Point at the person most likely to have a situationship they refuse to define.',
+'Point at the person who takes the longest to reply in the group chat but somehow knows everything.',
+'Point at the person who could accidentally go viral on TikTok.',
+'Point at the person most likely to spend their entire salary on a spontaneous weekend trip.',
+'Point at the person who would start dancing even when nobody else is ready.',
+'Point at the person who would become best friends with a stranger at the afterparty.',
+'Point at the person most likely to have stalked a date all the way back to 2017.',
+'Point at the person who would go on Love Is Blind and say “I’m here for love”.',
+'Point at the person who says “I’m on my way” while still wearing a towel.',
+'Point at the person who could give a TED Talk about a topic nobody asked about.',
+'Point at the person who would become the group leader on holiday without being elected.',
+'Point at the person most likely to send a text and regret it within 0.4 seconds.',
+'Point at the person who would use “2026 is the new 2016” as an excuse to revive an old flirtation.',
+'Point at the person who could win Eurovision with zero singing talent but unlimited confidence.',
+'Point at the person most likely to be the very last one on the dance floor.'
+];
+document.getElementById('roomBtn').onclick=()=>{const prompt=roomPrompts[Math.floor(Math.random()*roomPrompts.length)];chaosResult(prompt+' Everyone points at the same time: three, two, one! The person with the most votes has 10 seconds to defend themselves.','👉');};
+
+// 2026 soundtrack: songs that genuinely soundtracked the year / topped 2026 lists.
+const soundtrack=[
+{song:'Hånd i hånd',artist:'Tobias Sten',task:'Everyone sings along to the chorus — or invents a country version about their latest heartbreak.'},
+{song:'Lush Life',artist:'Zara Larsson',task:'Anyone who knows the dance has 15 seconds to teach it. Everyone else must improvise.'},
+{song:'Dai Dai',artist:'Shakira & Burna Boy',task:'Create a World Cup walkout entrance in pairs. The most dramatic hip moves win.'},
+{song:'Vikingblod',artist:'Oljeberget & Katastrofe',task:'The whole room does a synchronised rowing motion. One person is the captain.'},
+{song:'The One That Got Away',artist:'Katy Perry',task:'Point at the person most likely to text “do you miss me?” at 2:47 a.m.'},
+{song:'End of Beginning',artist:'Djo',task:'Create a dramatic 2026 year-in-review montage in slow motion with excessive nostalgia.'},
+{song:'Man I Need',artist:'Olivia Dean',task:'Give someone in the room a 10-second romantic music-video entrance.'},
+{song:'Swim',artist:'BTS',task:'K-pop formation! Three people create an eight-second synchronised choreography.'},
+{song:'The Fate of Ophelia',artist:'Taylor Swift',task:'Act out a dramatic breakup scene as if you are the lead in a music video.'},
+{song:'Håpløs',artist:'Roc Boyz & Vinni',task:'Everyone performs their best “I’m way too cool for this” entrance.'},
+{song:'Vil du noget?',artist:'Guldimund & Saveus',task:'Look deeply into a random person’s eyes and deliver an overly intense Danish love confession.'},
+{song:'En drøm om et menneske',artist:'APHACA',task:'Choose someone and give them an absurdly poetic 2026 tribute.'}
+];
+document.getElementById('songBtn').onclick=()=>{const track=soundtrack[Math.floor(Math.random()*soundtrack.length)];chaosResult(`🎵 ${track.song} — ${track.artist}. OPPDRAG: ${track.task} (Søk opp låten og sett den på!)`,'🎧');};
+
+// Tiny interaction sounds across the game.
+document.getElementById('addTeam').addEventListener('click',()=>beep(740));
+document.getElementById('reset').addEventListener('click',()=>beep(330));
+
 render();
 </script>
 </body>
