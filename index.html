@@ -29,7 +29,7 @@ h1 .script{font-family:'Playfair Display',serif;font-style:italic;font-weight:80
 .toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:18px 0 16px;flex-wrap:wrap}
 .teams{display:flex;gap:10px;flex-wrap:wrap}
 .team{display:flex;align-items:center;gap:8px;background:#fff9;border:1px solid #fff;border-radius:14px;padding:8px 12px;box-shadow:0 6px 20px #a94d7c12}
-.team input{width:90px;border:0;background:transparent;outline:0;color:var(--ink);font:700 13px 'DM Sans'}
+.team input{width:90px;border:0;background:transparent;outline:0;color:var(--ink);font:700 13px 'DM Sans'}.team-remove{border:0;background:#ffe4ef;color:#b64a7b;border-radius:50%;width:22px;height:22px;line-height:1;font-size:15px;padding:0;cursor:pointer}.team-remove:hover{background:#ffc6dc;transform:scale(1.1)}
 .score{font:800 15px 'DM Mono';color:var(--hot);min-width:28px}
 .actions{display:flex;gap:8px}
 button{font:700 12px 'DM Sans';cursor:pointer;border:0}
@@ -43,7 +43,7 @@ button{font:700 12px 'DM Sans';cursor:pointer;border:0}
 .cell{height:88px;border-radius:15px;background:linear-gradient(145deg,#8e65b5,#68418f);color:#fff0a8;font:800 clamp(20px,3vw,30px) 'DM Mono';display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;box-shadow:inset 0 -5px 0 #4e2e70,0 5px 12px #71448c25;transition:transform .2s,filter .2s}
 .cell:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 20%,#ffffff30 45%,transparent 70%);transform:translateX(-130%);transition:transform .5s}
 .cell:not(:disabled):hover{transform:translateY(-4px) scale(1.025);filter:brightness(1.12)}.cell:hover:before{transform:translateX(130%)}
-.cell:disabled{background:linear-gradient(145deg,#d9c6d7,#c9b7cc);color:#fff9;box-shadow:inset 0 -4px 0 #b7a1bb;cursor:default}
+.cell:disabled{background:linear-gradient(145deg,#d9c6d7,#c9b7cc);color:#fff9;box-shadow:inset 0 -4px 0 #b7a1bb;cursor:default}.cell.answered{background:linear-gradient(145deg,#f5a6c8,#d96b9f);color:#fff;box-shadow:inset 0 -4px 0 #b84f83}.cell.answered:after{content:'↺';position:absolute;right:8px;top:5px;font:12px 'DM Sans';opacity:.85}
 .cell.special{background:linear-gradient(145deg,#ff75b2,#e23e8c);color:#fff7cf;box-shadow:inset 0 -5px 0 #bd2c70,0 5px 12px #e64b9425}
 .board-note{text-align:center;font:10px 'DM Mono';letter-spacing:.12em;color:#a77a98;padding:16px 4px 5px;text-transform:uppercase}
 .footer{display:flex;justify-content:center;gap:9px;align-items:center;margin:24px auto 0;color:#986b87;font:10px 'DM Mono';letter-spacing:.12em;text-transform:uppercase}
@@ -70,7 +70,30 @@ button{font:700 12px 'DM Sans';cursor:pointer;border:0}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 .confetti{position:fixed;top:-20px;width:9px;height:15px;z-index:30;pointer-events:none;animation:fall 2.8s linear forwards}
 @keyframes fall{to{transform:translateY(110vh) rotate(900deg);opacity:.1}}
-@media(max-width:700px){.wrap{padding:18px 12px 45px}.hero{padding:45px 0 25px}.hero-deco{font-size:26px}.hero-deco.left{left:2%}.hero-deco.right{right:2%}.board-shell{padding:7px;border-radius:19px}.board{gap:5px}.category{min-height:75px;padding:7px 3px;font-size:10px;border-radius:10px}.category small{font-size:7px}.cell{height:68px;border-radius:9px;font-size:17px}.toolbar{align-items:flex-start}.team{padding:7px 8px}.team input{width:67px;font-size:11px}.team .score{font-size:12px}.actions{width:100%}.actions .btn{flex:1}.dialog{padding:24px 20px}.question{max-width:100%}.disco{width:70px;height:70px;right:9%;top:-45px}}
+@media(max-width:700px){.wrap{padding:18px 12px 45px}.hero{padding:45px 0 25px}.hero-deco{font-size:26px}.hero-deco.left{left:2%}.hero-deco.right{right:2%}.board-shell{padding:7px;border-radius:19px}.board{gap:5px}.category{min-height:75px;padding:7px 3px;font-size:10px;border-radius:10px}.category small{font-size:7px}.cell{height:68px;border-radius:9px;font-size:17px}.toolbar{align-items:flex-start}.team{padding:7px 8px}.team input{width:58px;font-size:11px}.team .score{font-size:12px}.actions{width:100%}.actions .btn{flex:1}.dialog{padding:24px 20px}.question{max-width:100%}.disco{width:70px;height:70px;right:9%;top:-45px}}
+
+/* EXTRA WHIMSY PACK ✨ */
+.fx-stage{position:fixed;inset:0;z-index:9;display:none;align-items:center;justify-content:center;overflow:hidden;pointer-events:none;background:#24102dba;backdrop-filter:blur(5px)}
+.fx-stage.active{display:flex;animation:fxFade .25s ease}
+.fx-title{position:absolute;top:14%;left:0;right:0;text-align:center;color:#fff;font:900 clamp(28px,6vw,58px) 'DM Sans';letter-spacing:-.06em;text-shadow:0 5px 25px #ff63b2;animation:fxTitle .8s cubic-bezier(.2,1.4,.4,1) both}
+.fx-sub{position:absolute;top:26%;left:0;right:0;text-align:center;color:#ffe8f4;font:500 12px 'DM Mono';letter-spacing:.2em;text-transform:uppercase}
+.fx-emoji{font-size:clamp(100px,24vw,220px);filter:drop-shadow(0 0 35px #ff9acb);animation:fxPop 1.15s cubic-bezier(.2,1.5,.4,1) both}
+.fx-stage.norway{background:radial-gradient(ellipse at center,#372b78eF,#100d35f5)}.fx-stage.norway:before{content:"";position:absolute;inset:-20%;background:repeating-linear-gradient(110deg,transparent 0 8%,#8ef7d322 9%,#a9a1ff44 12%,transparent 18%);filter:blur(17px);animation:aurora 1.5s ease-in-out infinite alternate}
+.fx-stage.denmark{background:radial-gradient(circle,#d91e50,#6d102e 75%)}.fx-stage.denmark:before{content:"";position:absolute;width:75vw;height:75vw;max-width:600px;max-height:600px;border-radius:50%;background:linear-gradient(90deg,transparent 43%,#fff 43% 55%,transparent 55%),linear-gradient(0deg,transparent 43%,#fff 43% 55%,transparent 55%);border:18px solid #fff;box-shadow:0 0 80px #fff8;animation:flagSpin 1.8s ease-out}
+.fx-stage.pop{background:radial-gradient(circle,#ffcf66,#ff4c9b 65%,#5b2b87)}.fx-stage.pop:before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 50%,#fff8 0 3deg,transparent 3deg 18deg);animation:spin .9s linear infinite}
+.fx-stage.who{background:radial-gradient(ellipse,#31405e,#111526)}.fx-stage.who:before{content:"";position:absolute;width:150vw;height:4px;background:#ffef9b;box-shadow:0 0 35px 15px #fff8;transform:rotate(-25deg);animation:scan 1.4s ease-in-out infinite alternate}
+.fx-stage.disco-fx{background:radial-gradient(circle,#6d2b78,#1a1238 72%)}.fx-stage.disco-fx:before{content:"";position:absolute;inset:-40%;background:repeating-conic-gradient(from 0deg,#ff8fc633 0 8deg,#fff7 8deg 10deg,transparent 10deg 22deg);animation:spin 1.8s linear infinite}
+.fx-stage.disco-fx .fx-emoji{animation:discoDrop 1.25s cubic-bezier(.12,.8,.25,1) both;filter:drop-shadow(0 0 22px #fff) drop-shadow(0 0 55px #ff4fa7)}
+@keyframes fxFade{from{opacity:0}to{opacity:1}}@keyframes fxPop{0%{transform:scale(.1) rotate(-40deg);opacity:0}65%{transform:scale(1.2) rotate(12deg)}100%{transform:scale(1) rotate(0);opacity:1}}
+@keyframes fxTitle{from{transform:translateY(-30px);opacity:0}to{transform:none;opacity:1}}@keyframes aurora{from{transform:translateX(-8%) skewX(-8deg)}to{transform:translateX(8%) skewX(8deg)}}@keyframes flagSpin{from{transform:rotate(-120deg) scale(.2)}to{transform:rotate(0) scale(1)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes scan{from{top:10%;left:-20%}to{top:90%;left:20%}}@keyframes discoDrop{0%{transform:translateY(-100vh) rotate(0) scale(.4)}75%{transform:translateY(25px) rotate(600deg) scale(1.1)}100%{transform:translateY(0) rotate(720deg) scale(1)}}
+.fx-spark{position:fixed;z-index:11;pointer-events:none;font-size:24px;animation:sparkFly .9s ease-out forwards}@keyframes sparkFly{to{transform:translate(var(--dx),var(--dy)) rotate(220deg) scale(0);opacity:0}}
+.elf-modal{position:fixed;inset:0;z-index:40;display:none;align-items:center;justify-content:center;padding:18px;background:#211027c9;backdrop-filter:blur(12px)}.elf-modal.open{display:flex;animation:fxFade .3s ease}
+.elf-card{position:relative;width:min(560px,100%);padding:30px 26px 25px;text-align:center;border-radius:30px;border:2px solid #fff;background:radial-gradient(circle at 50% 0,#fff,#ffe1ef 60%,#f9c4dc);box-shadow:0 25px 100px #09020b88;overflow:hidden;animation:elfEnter .65s cubic-bezier(.2,1.5,.4,1)}
+.elf-card:before{content:"";position:absolute;inset:-50%;background:repeating-conic-gradient(#ff6aa51c 0 7deg,transparent 7deg 15deg);animation:spin 18s linear infinite}
+.elf-content{position:relative;z-index:1}.elf-face{font-size:90px;display:block;filter:drop-shadow(0 8px 8px #a7437c40);animation:elfDance .6s ease-in-out infinite alternate}
+.elf-kicker{font:500 10px 'DM Mono';letter-spacing:.2em;color:#a34e7c;text-transform:uppercase;margin-top:6px}.elf-card h2{font:900 clamp(30px,7vw,48px) 'DM Sans';letter-spacing:-.06em;margin:9px 0;color:#401b39}.elf-target{display:inline-block;padding:8px 15px;border-radius:99px;background:#fff;color:#e23e8c;font:800 14px 'DM Mono';box-shadow:0 5px 18px #b84b8020}.elf-challenge{font:700 clamp(17px,3.8vw,22px) 'Playfair Display';line-height:1.35;color:#60334f;margin:19px auto 10px;max-width:430px}.elf-note{font-size:12px;color:#9b6d88;line-height:1.5;max-width:420px;margin:0 auto 20px}.elf-card .btn{padding:13px 18px}.elf-card .btn.primary{background:#d92f83;border-color:#d92f83}@keyframes elfEnter{from{transform:translateY(60px) rotate(-7deg) scale(.75);opacity:0}to{transform:none;opacity:1}}@keyframes elfDance{from{transform:rotate(-9deg) translateY(0)}to{transform:rotate(9deg) translateY(-9px)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+
 </style>
 </head>
 <body>
@@ -103,9 +126,11 @@ button{font:700 12px 'DM Sans';cursor:pointer;border:0}
   <div class="question" id="question">Spørsmålstekst</div>
   <div class="answer" id="answer"><strong>SVAR ✨</strong><br><span id="answerText"></span></div>
   <div class="dialog-actions"><button class="btn primary" id="reveal">Vis fasit ✨</button><button class="btn" id="next">Lukk spørsmål</button></div>
-  <div class="award"><span>Gi poeng til laget som svarte</span><div id="awardButtons"></div></div>
+  <div class="award"><span id="awardHint">Gi poeng til laget som svarte</span><div id="awardButtons"></div></div>
  </div>
 </div>
+<div class="fx-stage" id="fxStage" aria-hidden="true"><div class="fx-title" id="fxTitle">LET'S GO!</div><div class="fx-sub" id="fxSub">Nytt spørsmål låses opp</div><div class="fx-emoji" id="fxEmoji">✨</div></div>
+<div class="elf-modal" id="elfModal" role="dialog" aria-modal="true" aria-labelledby="elfHeading"><div class="elf-card"><div class="elf-content"><span class="elf-face" id="elfFace">🧝‍♀️</span><div class="elf-kicker">🚨 RAMPE-NISSE-ALARM · 5-MINUTTERS KAOS 🚨</div><h2 id="elfHeading">HO HO HOLD UP!</h2><div class="elf-target" id="elfTarget">TEAM DISCO</div><div class="elf-challenge" id="elfChallenge">En rampete utfordring dukker opp her.</div><p class="elf-note" id="elfNote">Valgfri slurk kan alltid byttes med alkoholfri drikke eller utfordringen – ingen press, bare moro 💗</p><button class="btn primary" id="elfDone">Vi tar den! ✨</button> <button class="btn" id="elfSkip">La nissen gå videre</button></div></div></div>
 <div class="toast" id="toast"></div>
 <script>
 // ✨ REDIGER SPØRSMÅLENE HER ✨
@@ -143,7 +168,7 @@ const categories = [
   ["PLACEHOLDER: En morsom nyttårs-challenge på 500 poeng!","PLACEHOLDER: Godkjent challenge / svar"]]}
 ];
 const values=[100,200,300,400,500];
-let teams=[{name:"Team Disco",score:0},{name:"Team Glitter",score:0}], used=new Set(), active=null;
+let teams=[{name:"Team Disco",score:0},{name:"Team Glitter",score:0}], used=new Set(), awarded=new Map(), active=null;
 const board=document.getElementById('board'), modal=document.getElementById('modal');
 function render(){
  board.innerHTML='';
@@ -151,34 +176,88 @@ function render(){
   const head=document.createElement('div');head.className='category';head.innerHTML=`<div><small>✦ KATEGORI ${String(ci+1).padStart(2,'0')}</small>${cat.name}</div>`;board.appendChild(head);
  });
  values.forEach((v,qi)=>categories.forEach((cat,ci)=>{
-  const key=`${ci}-${qi}`,b=document.createElement('button');b.className='cell'+(ci===4?' special':'');b.textContent=v;b.disabled=used.has(key);b.setAttribute('aria-label',`${cat.name}, ${v} poeng`);b.addEventListener('click',()=>openQuestion(ci,qi,key));board.appendChild(b);
+  const key=`${ci}-${qi}`,b=document.createElement('button');b.className='cell'+(ci===4?' special':'')+(awarded.has(key)?' answered':'');b.textContent=v;b.disabled=used.has(key)&&!awarded.has(key);b.setAttribute('aria-label',`${cat.name}, ${v} poeng${awarded.has(key)?', klikk for å endre vinner':''}`);b.addEventListener('click',()=>{sparkBurst(b);categoryFX(ci,()=>openQuestion(ci,qi,key));});board.appendChild(b);
  }));
  renderTeams();
 }
 function renderTeams(){
- document.querySelectorAll('.team').forEach((el,i)=>{if(teams[i]){el.querySelector('input').value=teams[i].name;el.querySelector('.score').textContent=teams[i].score;el.querySelector('.score').id=`score${i}`}});
- document.getElementById('teams').innerHTML=teams.map((t,i)=>`<div class="team"><input aria-label="Lag ${i+1} navn" data-team="${i}" value="${escapeHtml(t.name)}"><span class="score" id="score${i}">${t.score}</span></div>`).join('');
- document.querySelectorAll('[data-team]').forEach(inp=>inp.addEventListener('change',e=>teams[+e.target.dataset.team].name=e.target.value));
+ document.getElementById('teams').innerHTML=teams.map((t,i)=>`<div class="team"><input aria-label="Lag ${i+1} navn" data-team="${i}" value="${escapeHtml(t.name)}"><span class="score" id="score${i}">${t.score}</span><button class="team-remove" data-remove="${i}" aria-label="Slett ${escapeHtml(t.name)}" title="Slett lag">×</button></div>`).join('');
+ document.querySelectorAll('[data-team]').forEach(inp=>inp.addEventListener('change',e=>{teams[+e.target.dataset.team].name=e.target.value;renderTeams();}));
+ document.querySelectorAll('[data-remove]').forEach(btn=>btn.addEventListener('click',()=>removeTeam(+btn.dataset.remove)));
  document.getElementById('awardButtons').innerHTML=teams.map((t,i)=>`<button data-award="${i}">＋ ${escapeHtml(t.name)}</button>`).join('');
  document.querySelectorAll('[data-award]').forEach(b=>b.addEventListener('click',()=>award(+b.dataset.award)));
 }
+function removeTeam(i){
+ if(teams.length<=1){toast('Du må ha minst ett lag igjen 💗');return;}
+ const removed=teams[i];
+ // Keep score history consistent if a team is removed.
+ awarded.forEach((winner,key)=>{
+  if(winner===i){awarded.delete(key);used.delete(key);}
+  else if(winner>i)awarded.set(key,winner-1);
+ });
+ teams.splice(i,1);render();toast(`${removed.name} er fjernet fra spillet.`);
+}
 function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+const fxStage=document.getElementById('fxStage');
+const fxLooks=[
+ {cls:'norway',emoji:'🌌',title:'NORGE MODE!',sub:'Nordlys, fjell og full guffe'},
+ {cls:'denmark',emoji:'🇩🇰',title:'HEJ HEJ DANMARK!',sub:'Rød-hvidt kaos incoming'},
+ {cls:'pop',emoji:'📸',title:'POP CULTURE MOMENT!',sub:'Paparazzi! Serve the drama'},
+ {cls:'who',emoji:'🕵️',title:'MYSTERIET KALLER!',sub:'Detective mode: activated'},
+ {cls:'disco-fx',emoji:'🪩',title:'GRIP DISCOKULEN!',sub:'Disco inferno · alle på dansegulvet'}
+];
+function categoryFX(ci,done){
+ const f=fxLooks[ci];fxStage.className='fx-stage active '+f.cls;
+ document.getElementById('fxTitle').textContent=f.title;document.getElementById('fxSub').textContent=f.sub;document.getElementById('fxEmoji').textContent=f.emoji;
+ if(ci===4){confetti();setTimeout(()=>confetti(),350);}
+ setTimeout(()=>{fxStage.className='fx-stage';done();},ci===4?1750:1150);
+}
+function sparkBurst(el){const r=el.getBoundingClientRect();for(let i=0;i<12;i++){const x=document.createElement('span');x.className='fx-spark';x.textContent=['✦','✧','★','♡'][i%4];x.style.left=(r.left+r.width/2)+'px';x.style.top=(r.top+r.height/2)+'px';x.style.setProperty('--dx',(Math.cos(i*Math.PI/6)*95)+'px');x.style.setProperty('--dy',(Math.sin(i*Math.PI/6)*95)+'px');document.body.appendChild(x);setTimeout(()=>x.remove(),1000);}}
+const elfPranks=[
+ {text:'Alle på {team}: ta en valgfri liten slurk – eller gjør 5 sekunders dramatisk catwalk gjennom rommet.',note:'Slurk er helt valgfritt. Alkoholfri skål teller 100 %!'},
+ {text:'{team}: pek ut kveldens mest sannsynlige reality-TV-deltaker. Personen må holde en 10 sekunders takketale.',note:'Ingen slurk nødvendig – bare stjernestatus.'},
+ {text:'{team}: ta en valgfri slurk ELLER gjør deres beste nyttårsdans i 10 sekunder. Resten av rommet er jury.',note:'Vann, brus eller alkoholfri drikke er like god skål!'},
+ {text:'{team}: velg en person som må snakke med dansk aksent helt til neste spørsmål.',note:'Bonuspoeng for innsats og null krav om drikke.'},
+ {text:'{team}: alle må finne på et nytt artistnavn til personen til venstre. Stem frem det beste!',note:'Nissen krever kreativitet, ikke alkohol.'},
+ {text:'{team}: skål med valgfri drikke og gi en overdreven kompliment til laget på motsatt side.',note:'En alkoholfri skål er like gyldig.'},
+ {text:'{team}: gjør en synkron slow-motion feiring som om dere nettopp vant Eurovision.',note:'Nissen elsker showmanship.'},
+ {text:'{team}: ta en valgfri slurk ELLER syng refrenget fra en sang alle kjenner – helt alene.',note:'Velg selv. Vann og alkoholfritt er alltid med på festen.'},
+ {text:'{team}: velg kveldens DJ. DJ-en må spille luftgitar i 8 sekunder.',note:'Ingen drikkepress – bare kaos.'}
+];
+function showElfPrank(){if(!teams.length)return;const team=teams[Math.floor(Math.random()*teams.length)];const prank=elfPranks[Math.floor(Math.random()*elfPranks.length)];document.getElementById('elfTarget').textContent=team.name+' 👀';document.getElementById('elfChallenge').textContent=prank.text.replaceAll('{team}',team.name);document.getElementById('elfNote').textContent=prank.note+' 💗';document.getElementById('elfFace').textContent=Math.random()>.5?'🧝‍♀️':'🧝‍♂️';document.getElementById('elfModal').classList.add('open');confetti();}
+document.getElementById('elfDone').onclick=()=>{document.getElementById('elfModal').classList.remove('open');toast('Rampenissen er fornøyd. Foreløpig. 😈');};
+document.getElementById('elfSkip').onclick=()=>{document.getElementById('elfModal').classList.remove('open');toast('Nissen noterer seg dette... 👀');};
+// First surprise arrives five minutes after the page opens, then every five minutes.
+setInterval(showElfPrank,300000);
+
 function openQuestion(ci,qi,key){
  active={ci,qi,key};const [q,a]=categories[ci].questions[qi];
  document.getElementById('modalCategory').textContent=categories[ci].name;
  document.getElementById('modalPoints').textContent=values[qi]+' POENG';
  document.getElementById('question').textContent=q;document.getElementById('answerText').textContent=a;
  document.getElementById('answer').classList.remove('show');document.getElementById('reveal').textContent='Vis fasit ✨';
+ const previousWinner=awarded.get(key);
+ document.getElementById('awardHint').textContent=previousWinner!==undefined?`Nåværende vinner: ${teams[previousWinner]?.name||'ukjent lag'}. Velg et lag under for å endre.`:'Gi poeng til laget som svarte riktig.';
  modal.classList.add('open');renderTeams();
 }
 function closeQuestion(){modal.classList.remove('open');}
-function award(i){if(!active)return;teams[i].score+=values[active.qi];used.add(active.key);render();confetti();toast(`${teams[i].name} fikk ${values[active.qi]} poeng! ✨`);closeQuestion();}
+function award(i){
+ if(!active||!teams[i])return;
+ const oldWinner=awarded.get(active.key),points=values[active.qi];
+ if(oldWinner!==undefined){teams[oldWinner].score-=points;}
+ teams[i].score+=points;awarded.set(active.key,i);used.add(active.key);
+ const changed=oldWinner!==undefined&&oldWinner!==i;
+ render();confetti();toast(changed?`Vinner endret! ${teams[i].name} får ${points} poeng ✨`:`${teams[i].name} fikk ${points} poeng! ✨`);closeQuestion();
+}
 document.getElementById('reveal').onclick=()=>{document.getElementById('answer').classList.toggle('show');document.getElementById('reveal').textContent=document.getElementById('answer').classList.contains('show')?'Skjul fasit':'Vis fasit ✨';};
 document.getElementById('close').onclick=closeQuestion;document.getElementById('next').onclick=()=>{if(active)used.add(active.key);render();closeQuestion();};
 modal.addEventListener('click',e=>{if(e.target===modal)closeQuestion();});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeQuestion();});
 document.getElementById('addTeam').onclick=()=>{if(teams.length>=4){toast('Maks fire lag – la konkurransen begynne!');return;}teams.push({name:`Team ${teams.length+1}`,score:0});renderTeams();};
-document.getElementById('reset').onclick=()=>{if(confirm('Nullstille alle poeng og åpne alle spørsmål igjen?')){used.clear();teams.forEach(t=>t.score=0);render();toast('Nytt spill, ny sjanse! 🥂');}};
+document.getElementById('reset').onclick=()=>{
+ if(!confirm('Nullstille spillet? Alle poeng og markerte spørsmål fjernes. Lagene beholdes – du kan slette enkeltlag med ×.'))return;
+ used.clear();awarded.clear();teams.forEach(t=>t.score=0);render();toast('Spillet er nullstilt! Lagene er beholdt 🥂');
+};
 let toastTimer;function toast(msg){const el=document.getElementById('toast');el.textContent=msg;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2300);}
 function confetti(){for(let i=0;i<55;i++){const p=document.createElement('i');p.className='confetti';p.style.left=Math.random()*100+'vw';p.style.background=['#ff5da2','#ffd36e','#a87bd4','#fff','#ff9bc5'][i%5];p.style.animationDelay=Math.random()*.5+'s';p.style.transform=`rotate(${Math.random()*360}deg)`;document.body.appendChild(p);setTimeout(()=>p.remove(),3500);}}
 render();
